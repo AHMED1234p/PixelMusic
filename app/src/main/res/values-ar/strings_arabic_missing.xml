@@ -1,0 +1,1112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pixel Music</string>
+    <string name="app_name_change_message">لقد غيّرنا اسم تطبيقنا من PixelMusic إلى PixelMusic بسبب مشكلة تتعلق بالعلامة التجارية. واصل الاستماع!</string>
+    <string name="all_files_access_description">لتعديل البيانات الوصفية للأغاني (ملفات .mp3)، يحتاج PixelMusic إلى صلاحية خاصة للوصول إلى جميع الملفات. يتيح ذلك تعديل وسوم المقاطع مباشرةً. يرجى منح هذه الصلاحية في الشاشة التالية لتفعيل تعديل البيانات الوصفية.</string>
+    <string name="all_files_access_setting">الوصول إلى جميع الملفات</string>
+    <string name="close_lyrics_sheet">إغلاق شاشة الكلمات</string>
+    <string name="cant_find_lyrics">تعذّر العثور على كلمات لهذه الأغنية.</string>
+    <string name="lrclib_uri">https://lrclib.net/</string>
+    <string name="save_lyrics_as_lrc">حفظ الكلمات بصيغة .lrc</string>
+    <string name="lyrics_sync_offset">إزاحة مزامنة الكلمات</string>
+    <string name="lyrics_sync_offset_format">%+.1fs</string>
+    <string name="lyrics_sync_offset_reset">إعادة ضبط</string>
+    <string name="lyrics_earlier">أبكر</string>
+    <string name="lyrics_later">أبطأ</string>
+    <string name="library_background_sync">جارٍ الإنهاء في الخلفية…</string>
+    <string name="artist_picker_supporting_text">افتح أي فنان مشارك في هذا المقطع.</string>
+    <string name="close_external_player">إغلاق المشغّل العائم</string>
+    <string name="pause_playback">إيقاف التشغيل مؤقتًا</string>
+    <string name="ai_error_api_key">يرجى ضبط مفتاح API صالح لمزوّد الذكاء الاصطناعي المحدد في الإعدادات.</string>
+    <string name="ai_error_generic">خطأ في الذكاء الاصطناعي: %s</string>
+    <string name="ai_error_quota">رفض مزوّد الذكاء الاصطناعي المحدد الطلب لأن الحساب لا يملك رصيدًا أو حصة متاحة.</string>
+    <string name="ai_error_model_unavailable">نموذج الذكاء الاصطناعي المحدد لم يعد متاحًا. حاول PixelMusic التبديل تلقائيًا إلى نموذج مدعوم.</string>
+    <string name="ai_no_songs_found">لم يتمكن الذكاء الاصطناعي من العثور على أغانٍ لطلبك.</string>
+    <string name="ai_prompt_empty">اكتب فكرة لـ Daily Mix الخاص بك</string>
+    <string name="ai_daily_mix_updated">تم تحديث Daily Mix بالذكاء الاصطناعي</string>
+    <string name="ai_no_songs_for_mix">لم يتمكن الذكاء الاصطناعي من العثور على أغانٍ لهذا المزيج</string>
+    <string name="shortcut_playlist_long">آخر قائمة تشغيل تم تشغيلها</string>
+    <string name="could_not_update">تعذّر التحديث: %s</string>
+    <string name="playlist_export_folder_display">Music/PixelMusic Exports</string>
+    <string name="ai_playlist_gemini_key_required">يرجى ضبط مفتاح Gemini API في الإعدادات.</string>
+    <string name="watch_transfer_sending_n_to_watch">جارٍ إرسال %1$d أغنية إلى الساعة</string>
+    <string name="watch_transfer_sending_to_watch">جارٍ الإرسال إلى الساعة</string>
+    <string name="watch_transfer_complete">اكتمل النقل</string>
+    <string name="watch_transfer_failed">فشل النقل</string>
+    <string name="watch_transfer_cancelled">أُلغي النقل</string>
+    <string name="watch_transfer_preparing">جارٍ تحضير النقل إلى الساعة</string>
+    <string name="watch_transfer_summary_n">%1$d عمليات نقل</string>
+    <string name="watch_transfer_starting">جارٍ بدء النقل…</string>
+    <string name="watch_transfer_multiple_active">عدة عمليات نقل نشطة</string>
+    <string name="watch_transfer_preparing_transfer">جارٍ تحضير النقل…</string>
+    <string name="watch_transfer_status_transferring">جارٍ النقل</string>
+    <string name="watch_transfer_status_completed">اكتمل</string>
+    <string name="watch_transfer_status_failed">فشل</string>
+    <string name="watch_transfer_status_cancelled">أُلغي</string>
+    <string name="watch_transfer_status_preparing">جارٍ التحضير</string>
+    <string name="watch_transfer_starting_short">جارٍ البدء</string>
+    <string name="watch_transfer_channel_name">عمليات النقل إلى الساعة</string>
+    <string name="watch_transfer_channel_description">يعرض التقدم المباشر لنقل الموسيقى من الهاتف إلى الساعة</string>
+    <string name="cast_server_channel_name">خادم وسائط Cast</string>
+    <string name="cast_server_notification_title">جارٍ البث إلى الجهاز</string>
+    <string name="cast_server_notification_text">جارٍ تقديم الوسائط إلى جهاز Cast</string>
+    <string name="cast_server_foreground_error">%1$s: %2$s</string>
+    <string name="models_fetch_failed">فشل تحميل النماذج</string>
+    <string name="share_sheet_title">مشاركة</string>
+    <string name="share_sheet_chooser_title">مشاركة عبر</string>
+    <string name="share_card_tab_song">بطاقة الأغنية</string>
+    <string name="share_card_tab_lyrics">بطاقة الكلمات</string>
+    <string name="share_action_snapchat">قصة\nSnapchat</string>
+    <string name="share_action_instagram">قصة\nInstagram</string>
+    <string name="share_action_download_card">حفظ\nالبطاقة</string>
+    <string name="share_action_copy_yt_link">نسخ رابط\nYT</string>
+    <string name="share_action_more_apps">مشاركة\nالمزيد</string>
+    <string name="share_action_add_to_playlist">إضافة إلى قائمة تشغيل</string>
+    <string name="share_action_add_to_playlist_sub">أضف هذه الأغنية إلى إحدى قوائم التشغيل لديك</string>
+    <string name="share_action_copy_github_link">نسخ رابط التطبيق</string>
+    <string name="share_card_saved">تم حفظ البطاقة في الصور</string>
+    <string name="share_link_copied">تم نسخ الرابط إلى الحافظة</string>
+    <string name="share_text_format">أستمع الآن إلى \"%1$s\" لـ %2$s 🎵\n%3$s</string>
+    <string name="player_menu_share_card">مشاركة بطاقة القصة</string>
+    <string name="player_menu_download">تنزيل الأغنية</string>
+    <string name="player_menu_add_to_playlist">إضافة إلى قائمة تشغيل</string>
+    <string name="not_interested">غير مهتم</string>
+    <string name="marked_not_interested">تم وضع علامة «غير مهتم»</string>
+    <string name="action_dislike">لم تعجبني</string>
+    <string name="action_disliked">لم تعجبك</string>
+    <string name="cd_player_more_options">خيارات أخرى</string>
+    <string name="cd_player_theme">تغيير المظهر</string>
+    <string name="cloud_downloads_title">التنزيلات</string>
+    <string name="cloud_downloads_settings_subtitle">إدارة المقاطع غير المتصلة والتخزين</string>
+    <string name="cloud_downloads_storage_used">مساحة التخزين غير المتصل المستخدمة</string>
+    <string name="cloud_downloads_storage_summary">اكتمل %1$d · الإجمالي %2$d</string>
+    <string name="cloud_downloads_active_section">في الانتظار وقيد التنزيل</string>
+    <string name="cloud_downloads_failed_section">فشل</string>
+    <string name="cloud_downloads_completed_section">اكتمل</string>
+    <string name="cloud_downloads_section_count">%1$s · %2$d</string>
+    <string name="cloud_downloads_unknown_track">مقطع غير معروف</string>
+    <string name="cloud_downloads_downloaded_size">تم التنزيل · %1$s</string>
+    <string name="cloud_downloads_failed_fallback">فشل التنزيل</string>
+    <string name="cloud_downloads_empty_title">لا توجد تنزيلات غير متصلة</string>
+    <string name="cloud_downloads_empty_subtitle">ستظهر هنا المقاطع التي تنزّلها.</string>
+    <string name="cloud_download_retry">إعادة المحاولة</string>
+    <string name="cloud_remove_download">إزالة</string>
+    <string name="cloud_download_queued">في الانتظار</string>
+    <string name="cloud_downloading">جارٍ التنزيل…</string>
+    <string name="cloud_download_progress">%1$d%%</string>
+    <string name="cloud_download_select_all">تحديد الكل</string>
+    <string name="cloud_download_deselect_all">إلغاء تحديد الكل</string>
+    <string name="cloud_download_delete_selected">حذف المحدد</string>
+    <string name="cloud_download_play_selected">تشغيل المحدد</string>
+    <string name="cloud_download_play_all">تشغيل الكل</string>
+    <string name="cloud_download_shuffle_all">تشغيل عشوائي للكل</string>
+    <string name="in_your_library">في مكتبتك</string>
+    <string name="auth_server_url_placeholder_https">https://music.example.com</string>
+    <string name="auth_navidrome_пароль_hint">كلمة مرور التطبيق تعمل أيضًا إذا كان الخادم يدعمها.</string>
+    <string name="auth_prefill_https">إدراج https://</string>
+    <string name="auth_jellyfin_server_placeholder">http://192.168.1.100:8096</string>
+    <string name="auth_gdrive_toast_connected">تم الاتصال بـ Google Drive!</string>
+    <string name="auth_gdrive_title">Google Drive</string>
+    <string name="auth_web_exit_confirm_title_netease">الخروج من تسجيل الدخول إلى NetEase؟</string>
+    <string name="auth_web_exit_confirm_title_qq">الخروج من تسجيل الدخول إلى QQ Music؟</string>
+    <string name="auth_web_exit_confirm_body">يمكنك العودة لاحقًا. ستُفقد حالة الصفحة الحالية عند الإغلاق.</string>
+    <string name="auth_exit">خروج</string>
+    <string name="auth_stay">البقاء</string>
+    <string name="auth_login_netease_title">تسجيل الدخول إلى NetEase Music</string>
+    <string name="auth_login_qq_title">تسجيل الدخول إلى QQ Music</string>
+    <string name="auth_web_cd_web_back">رجوع في الصفحة</string>
+    <string name="auth_web_cd_web_forward">تقدم في الصفحة</string>
+    <string name="auth_web_cd_refresh">تحديث</string>
+    <string name="auth_web_cd_open_home">فتح الصفحة الرئيسية</string>
+    <string name="auth_saving">جارٍ الحفظ…</string>
+    <string name="auth_done">تم</string>
+    <string name="auth_dial_plus">+</string>
+    <string name="auth_snackbar_page_timeout">انتهت مهلة تحميل الصفحة. يمكنك إعادة المحاولة دون فقدان تقدمك.</string>
+    <string name="auth_error_cookies_unreadable">تعذّرت قراءة ملفات تعريف الارتباط للجلسة.</string>
+    <string name="auth_page_slow">تحميل الصفحة يستغرق وقتًا طويلًا. استخدم التحديث أو جرّب شبكة أخرى.</string>
+    <string name="auth_webview_load_failed">فشل تحميل WebView.</string>
+    <string name="auth_http_error_loading_netease">خطأ HTTP %1$d أثناء تحميل NetEase.</string>
+    <string name="auth_http_error_loading_qq">خطأ HTTP %1$d أثناء تحميل QQ Music.</string>
+    <string name="auth_error_no_cookies">لم يتم العثور على ملفات تعريف ارتباط. سجّل الدخول أولًا.</string>
+    <string name="auth_error_netease_login_incomplete">لم يتم اكتشاف تسجيل الدخول بعد. أكمل تسجيل الدخول إلى NetEase قبل الضغط على تم.</string>
+    <string name="auth_error_qq_login_incomplete">لم يتم اكتشاف تسجيل الدخول بعد. أكمل تسجيل الدخول إلى QQ Music قبل الضغط على تم.</string>
+    <string name="ai_metadata_headline_success">تم الوسم بإتقان!</string>
+    <string name="ai_metadata_headline_default">بيانات وصفية بالذكاء الاصطناعي</string>
+    <string name="ai_metadata_subtitle_generating">جارٍ استشارة دليل Daily Mix…</string>
+    <string name="ai_metadata_subtitle_review">راجع التفاصيل المُنشأة وحسّنها</string>
+    <string name="action_try_again">حاول مرة أخرى</string>
+    <string name="action_apply_changes">تطبيق التغييرات</string>
+    <string name="cd_use_gemini_ai">استخدام Gemini AI</string>
+    <string name="song_info_checking_watch">جارٍ فحص الساعة</string>
+    <string name="song_info_transferring_percent">جارٍ النقل %1$d%%</string>
+    <string name="song_info_transferring_to_watch">جارٍ النقل إلى الساعة</string>
+    <string name="song_info_transfer_in_progress">النقل قيد التنفيذ</string>
+    <string name="song_info_send_to_watch">إرسال إلى الساعة</string>
+    <string name="song_info_watch_unavailable">الساعة غير متاحة</string>
+    <string name="cd_send_song_to_watch">إرسال الأغنية إلى الساعة</string>
+    <string name="cd_watch_unavailable">الساعة غير متاحة</string>
+    <string name="settings_category_lossless_title">مصادر الجودة العالية</string>
+    <string name="settings_category_lossless_subtitle">Tidal وQobuz وDeezer وApple Music عبر مجمّع المصادر</string>
+    <string name="lossless_tidal_login">تسجيل الدخول إلى Tidal</string>
+    <string name="lossless_auth_webview_tidal_subtitle">سجّل الدخول إلى Tidal أدناه. يحفظ PixelMusic الجلسة تلقائيًا.</string>
+    <string name="lossless_tidal_login_success">تم تسجيل الدخول إلى Tidal</string>
+    <string name="lossless_tidal_account_free_warning">هذا الحساب في Tidal ليس HiFi/Premium. قد يفشل التشغيل بجودة عالية عبر Tidal، وسيعود التطبيق إلى مصادر أخرى.</string>
+    <string name="lossless_tidal_login_webplayer_fallback">تعذّر إكمال تسجيل الدخول المعتاد؛ سيتم فتح مشغّل Tidal على الويب بدلًا منه. سجّل الدخول فقط وسيتصل التشغيل تلقائيًا.</string>
+    <string name="lossless_deezer_login">تسجيل الدخول إلى Deezer</string>
+    <string name="lossless_auth_webview_deezer_subtitle">سجّل الدخول إلى Deezer أدناه. يُحفظ ملف تعريف الارتباط للجلسة تلقائيًا.</string>
+    <string name="lossless_deezer_login_success">تم تسجيل الدخول إلى Deezer باسم %1$s</string>
+    <string name="lossless_deezer_manual_arl">تسجيل الدخول يدويًا بملف تعريف ارتباط ARL</string>
+    <string name="lossless_deezer_manual_arl_hint">Deezer غير متاح في منطقتك؟ سجّل الدخول من أي متصفح (يعمل VPN)، وانسخ قيمة ملف تعريف الارتباط arl والصقها هنا.</string>
+    <string name="lossless_deezer_manual_arl_apply">تحقق وسجّل الدخول</string>
+    <string name="lossless_deezer_arl_invalid">لم تعمل قيمة ARL هذه — انسخ قيمة ملف تعريف الارتباط arl كاملة وحاول مرة أخرى.</string>
+    <string name="lossless_qobuz_login">تسجيل الدخول إلى Qobuz</string>
+    <string name="lossless_auth_webview_qobuz_subtitle">سجّل الدخول إلى Qobuz أدناه. تُلتقط بيانات اعتمادك تلقائيًا.</string>
+    <string name="lossless_qobuz_login_success">تمت إضافة حساب Qobuz</string>
+    <string name="lossless_qobuz_app_secret_title">أدخل app secret الخاص بـ Qobuz</string>
+    <string name="lossless_qobuz_app_secret_hint">app_secret (من مصدر الرمز المميز لديك)</string>
+    <string name="lossless_applemusic_login">تسجيل الدخول إلى Apple Music</string>
+    <string name="lossless_applemusic_login_subtitle">سجّل الدخول بمعرّف Apple ID الخاص بك — يتم جلب Music User Token تلقائيًا.</string>
+    <string name="lossless_applemusic_login_failed">تعذّر جلب رمز Apple Music — جرّب لصق الرموز يدويًا</string>
+    <string name="lossless_applemusic_login_success">تم تسجيل الدخول إلى Apple Music</string>
+    <string name="auth_web_login_security_note_qq">ملاحظة أمنية: تُدخل كلمة مرورك في صفحات QQ Music على الويب فقط. يخزّن PixelMusic ملفات تعريف ارتباط الجلسة لمزامنة مكتبتك.</string>
+    <string name="auth_web_login_security_note_netease">ملاحظة أمنية: تُدخل كلمة مرورك في صفحات NetEase على الويب فقط. يخزّن PixelMusic ملفات تعريف ارتباط الجلسة (MUSIC_U) لمزامنة مكتبتك.</string>
+    <string name="auth_error_read_qq_cookies_failed">فشلت قراءة ملفات تعريف ارتباط QQ Music: %1$s</string>
+    <string name="auth_error_read_netease_cookies_failed">فشلت قراءة ملفات تعريف ارتباط NetEase: %1$s</string>
+    <string name="auth_gdrive_setting_up">جارٍ إعداد Google Drive…</string>
+    <string name="auth_gdrive_connect_title">الاتصال بـ Google Drive</string>
+    <string name="auth_gdrive_connect_subtitle">بثّ ملفات الموسيقى مباشرةً من Google Drive</string>
+    <string name="auth_gdrive_sign_in_with_google">تسجيل الدخول بحساب Google</string>
+    <string name="auth_gdrive_select_music_folder_title">اختر مجلد الموسيقى</string>
+    <string name="auth_gdrive_select_music_folder_subtitle">اختر مجلدًا أو أنشئ واحدًا لاستخدامه كمصدر للموسيقى</string>
+    <string name="auth_gdrive_create_pixelmusic_music_title">إنشاء \"PixelMusic Music\"</string>
+    <string name="auth_gdrive_create_folder_here_hint">أنشئ مجلدًا جديدًا هنا لموسيقاك</string>
+    <string name="auth_gdrive_no_folders_here">لا توجد مجلدات هنا</string>
+    <string name="auth_gdrive_use_this_folder">استخدام</string>
+    <string name="auth_gdrive_cd_open_folder">فتح المجلد</string>
+    <string name="presentation_batch_b_accounts_connected_hero_title">الحسابات المتصلة</string>
+    <string name="presentation_batch_b_accounts_connected_hero_body">أدِر المزوّدين المرتبطين وأبقِ كل تكامل تحت سيطرتك.</string>
+    <string name="presentation_batch_b_accounts_stat_active">نشط</string>
+    <string name="presentation_batch_b_accounts_stat_available">متاح</string>
+    <string name="presentation_batch_b_accounts_status_soon">قريبًا</string>
+    <string name="presentation_batch_b_accounts_coming_soon_short">قريبًا</string>
+    <string name="presentation_batch_b_accounts_service_paren_coming_soon">%1$s (قريبًا)</string>
+    <string name="presentation_batch_b_service_telegram">Telegram</string>
+    <string name="presentation_batch_b_service_netease">NetEase Music</string>
+    <string name="presentation_batch_b_export_as_m3u">تصدير بصيغة M3U</string>
+    <string name="presentation_batch_b_export_as_m3u_desc">ملف قائمة تشغيل لمشغّلات الوسائط</string>
+    <string name="presentation_batch_b_export_as_csv">تصدير بصيغة CSV</string>
+    <string name="presentation_batch_b_export_as_csv_desc">متوافق مع جداول البيانات وسهل الاستيراد</string>
+    <string name="presentation_batch_b_export_save">حفظ</string>
+    <string name="presentation_batch_b_export_share">مشاركة</string>
+    <string name="presentation_batch_b_import_playlist">استيراد قائمة تشغيل</string>
+    <string name="presentation_batch_b_import_m3u">استيراد M3U</string>
+    <string name="presentation_batch_b_import_csv">استيراد CSV</string>
+    <string name="presentation_batch_b_importing">جارٍ استيراد قائمة التشغيل</string>
+    <string name="presentation_batch_b_import_progress">جارٍ استيراد المقطع %1$d من %2$d</string>
+    <string name="presentation_batch_b_resolving">جارٍ جلب البيانات الوصفية من الإنترنت…</string>
+    <string name="presentation_batch_b_download_playlist">تنزيل قائمة التشغيل</string>
+    <string name="library_storage_filter_local">محلي فقط</string>
+    <string name="library_storage_filter_telegram">Telegram</string>
+    <string name="library_storage_filter_youtube">YouTube</string>
+    <string name="library_storage_filter_downloaded_only">منزَّل</string>
+    <string name="cd_ai">Last.fm</string>
+    <string name="ai_playlist_headline_perfect">منتقاة بإتقان</string>
+    <string name="ai_playlist_headline_daily_mix">Daily Mix</string>
+    <string name="ai_playlist_subtitle_journey_ready">رحلتك الصوتية جاهزة</string>
+    <string name="ai_playlist_subtitle_generator">مولّد Daily Mix</string>
+    <string name="ai_playlist_description">أنشئ مزيجًا مخصصًا بناءً على ملفك في Last.fm مباشرةً داخل Daily Mix.</string>
+    <string name="ai_playlist_section_size">حجم قائمة التشغيل</string>
+    <string name="ai_playlist_min_songs">الحد الأدنى للأغاني</string>
+    <string name="ai_playlist_max_songs">الحد الأقصى للأغاني</string>
+    <string name="ai_playlist_prompt_placeholder">مثال: وسم نوع موسيقي أو فنان أو مقطع مشابه…</string>
+    <string name="ai_playlist_tap_to_retry">انقر لإعادة المحاولة</string>
+    <string name="ai_playlist_status_default">تم إنشاء مزيج التوصيات!</string>
+    <string name="ai_playlist_generating">جارٍ الإنشاء…</string>
+    <string name="ai_playlist_ready_to_play">جاهز للتشغيل</string>
+    <string name="ai_playlist_generate">إنشاء مزيج</string>
+    <string name="presentation_batch_d_watch_transfer_cd">النقل إلى الساعة</string>
+    <string name="presentation_batch_d_view_section_cloud">السحابة</string>
+    <string name="presentation_batch_d_telegram_cloud_channels">قنوات Telegram السحابية</string>
+    <string name="presentation_batch_d_topics_display">عرض المواضيع</string>
+    <string name="presentation_batch_d_topic_mode_channels">القنوات</string>
+    <string name="presentation_batch_d_topic_mode_topics">المواضيع</string>
+    <string name="presentation_batch_d_topic_mode_both">كلاهما</string>
+    <string name="presentation_batch_d_generating_ai_metadata">جارٍ إنشاء البيانات الوصفية بالذكاء الاصطناعي…</string>
+    <string name="presentation_batch_d_expand_tab_menu_cd">توسيع القائمة</string>
+    <string name="presentation_batch_d_watch_sending_title">الإرسال إلى الساعة</string>
+    <string name="presentation_batch_d_watch_starting_transfer">جارٍ بدء النقل…</string>
+    <string name="presentation_batch_d_watch_status_transferring">جارٍ النقل</string>
+    <string name="presentation_batch_d_watch_status_completed">اكتمل</string>
+    <string name="presentation_batch_d_watch_status_failed">فشل</string>
+    <string name="presentation_batch_d_watch_status_cancelled">أُلغي</string>
+    <string name="presentation_batch_d_watch_status_preparing">جارٍ التحضير</string>
+    <string name="presentation_batch_d_watch_preparing_transfer">جارٍ تحضير النقل…</string>
+    <string name="presentation_batch_d_watch_cancel_transfer">إلغاء النقل</string>
+    <string name="presentation_batch_d_eq_reset_duration_cd">إعادة ضبط المدة</string>
+    <string name="autoplay">التشغيل التلقائي</string>
+    <string name="presentation_batch_e_creation_mode_ai">بالذكاء الاصطناعي</string>
+    <string name="presentation_batch_e_creation_mode_ai_subtitle_enabled">أنشئ قائمة تشغيل منتقاة بخيارات تحكم متقدمة.</string>
+    <string name="presentation_batch_e_creation_mode_ai_subtitle_disabled">يتطلب ضبط مفتاح Gemini API في الإعدادات.</string>
+    <string name="presentation_batch_e_setup_api_key">إعداد مفتاح API</string>
+    <string name="presentation_batch_e_ai_playlist_lab_title">مختبر قوائم التشغيل بالذكاء الاصطناعي</string>
+    <string name="presentation_batch_e_ai_reset">إعادة ضبط</string>
+    <string name="presentation_batch_e_ai_generating">جارٍ الإنشاء…</string>
+    <string name="presentation_batch_e_ai_generate">إنشاء</string>
+    <string name="presentation_batch_e_ai_section_intent">الغرض</string>
+    <string name="presentation_batch_e_ai_playlist_name_optional">اسم قائمة التشغيل (اختياري)</string>
+    <string name="presentation_batch_e_ai_feel_label">ما الإحساس الذي تريده من قائمة التشغيل هذه؟</string>
+    <string name="presentation_batch_e_ai_feel_placeholder">مثال: قيادة عند الغروب مع موسيقى سينثسايزر دافئة</string>
+    <string name="presentation_batch_e_ai_section_direction">الاتجاه</string>
+    <string name="presentation_batch_e_ai_mood_label">المزاج</string>
+    <string name="presentation_batch_e_ai_activity_label">النشاط</string>
+    <string name="presentation_batch_e_ai_era_label">الحقبة</string>
+    <string name="presentation_batch_e_ai_section_curation">محرك الانتقاء</string>
+    <string name="presentation_batch_e_ai_energy_label">الطاقة</string>
+    <string name="presentation_batch_e_ai_energy_description">يتحكم في حدّة الأغاني وإيقاعها. 1 = هادئ/بطيء، 5 = حماسي/سريع.</string>
+    <string name="presentation_batch_e_ai_discovery_label">الاكتشاف</string>
+    <string name="presentation_batch_e_ai_discovery_description">يتحكم في مدى ألفة الاختيارات. 1 = أكثر مفضلاتك تشغيلًا، 5 = أغانٍ نادرًا ما تُشغَّل.</string>
+    <string name="presentation_batch_e_ai_min_songs">الحد الأدنى للأغاني</string>
+    <string name="presentation_batch_e_ai_max_songs">الحد الأقصى للأغاني</string>
+    <string name="presentation_batch_e_ai_section_filters">عوامل التصفية</string>
+    <string name="presentation_batch_e_ai_prioritize_genres">أنواع موسيقية ذات أولوية (اختياري)</string>
+    <string name="presentation_batch_e_ai_prioritize_genres_placeholder">مثال: synthwave, indie pop</string>
+    <string name="presentation_batch_e_ai_avoid_genres">أنواع موسيقية تُتجنَّب (اختياري)</string>
+    <string name="presentation_batch_e_ai_avoid_genres_placeholder">مثال: metal, hard trap</string>
+    <string name="presentation_batch_e_ai_preferred_language">اللغة المفضلة (اختياري)</string>
+    <string name="presentation_batch_e_ai_preferred_language_placeholder">مثال: العربية، الإنجليزية، موسيقى بدون كلمات</string>
+    <string name="presentation_batch_e_ai_prioritize_favorites">إعطاء الأولوية للمفضلات</string>
+    <string name="presentation_batch_e_ai_avoid_explicit">تجنّب الكلمات الصريحة</string>
+    <string name="presentation_batch_e_ai_section_prompt_preview">معاينة الطلب</string>
+    <string name="presentation_batch_e_ai_prompt_preview_empty">سيظهر طلبك النهائي هنا بعد إضافة تفضيلاتك.</string>
+    <string name="presentation_batch_e_ai_hero_title">انتقِ بدقة</string>
+    <string name="presentation_batch_e_ai_hero_subtitle">حدّد المزاج والنشاط والقيود والعمق.</string>
+    <string name="presentation_batch_e_ai_hero_library_note">سيستخدم الذكاء الاصطناعي الأغاني الموجودة في مكتبتك المحلية فقط.</string>
+    <string name="presentation_batch_e_ai_error_add_instruction">أضف تعليمة واحدة على الأقل للذكاء الاصطناعي.</string>
+    <string name="presentation_batch_e_ai_error_song_range">حدّد نطاقًا صالحًا لعدد الأغاني.</string>
+    <string name="presentation_batch_e_ai_level_out_of_five">%1$d/5</string>
+    <string name="presentation_batch_e_ai_custom_chip">مخصص…</string>
+    <string name="presentation_batch_e_ai_enter_custom_title">أدخل قيمة مخصصة</string>
+    <string name="presentation_batch_e_ai_enter_custom_label">أدخل قيمتك المخصصة</string>
+    <string name="presentation_batch_e_ai_era_any">أي حقبة</string>
+    <string name="presentation_batch_e_ai_prompt_core_request">الطلب الأساسي: %1$s.</string>
+    <string name="presentation_batch_e_ai_prompt_mood">المزاج المستهدف: %1$s.</string>
+    <string name="presentation_batch_e_ai_prompt_activity">سياق النشاط: %1$s.</string>
+    <string name="presentation_batch_e_ai_prompt_era">الحقبة المطلوبة: %1$s.</string>
+    <string name="presentation_batch_e_ai_prompt_prioritize_genres">أنواع موسيقية ذات أولوية: %1$s.</string>
+    <string name="presentation_batch_e_ai_prompt_avoid_genres">أنواع موسيقية تُتجنَّب: %1$s.</string>
+    <string name="presentation_batch_e_ai_prompt_preferred_language">اللغة المفضلة: %1$s.</string>
+    <string name="presentation_batch_e_ai_prompt_energy">مستوى الطاقة المستهدف: %1$d/5.</string>
+    <string name="presentation_batch_e_ai_prompt_discovery">مستوى الاكتشاف المستهدف: %1$d/5 حيث 1 مألوف و5 أغانٍ نادرة.</string>
+    <string name="presentation_batch_e_ai_prompt_prioritize_favorites">أعطِ الأولوية للأغاني الأقرب إلى مفضلات المستمع متى أمكن.</string>
+    <string name="presentation_batch_e_ai_prompt_avoid_explicit">تجنّب الكلمات الصريحة كلما وُجدت بدائل.</string>
+    <string name="presentation_batch_e_ai_prompt_smooth_transitions">حافظ على سلاسة الانتقالات وتجنّب تجميع الفنان نفسه بشكل متكرر.</string>
+    <string-array name="presentation_batch_e_ai_mood_options">
+        <item>هادئ</item>
+        <item>حماسي</item>
+        <item>سعيد</item>
+        <item>داكن</item>
+        <item>رومانسي</item>
+        <item>حزين</item>
+    </string-array>
+    <string-array name="presentation_batch_e_ai_activity_options">
+        <item>تمرين رياضي</item>
+        <item>تركيز</item>
+        <item>رحلة برية</item>
+        <item>حفلة</item>
+        <item>دراسة</item>
+        <item>وقت متأخر من الليل</item>
+    </string-array>
+    <string-array name="presentation_batch_e_ai_era_options">
+        <item>@string/presentation_batch_e_ai_era_any</item>
+        <item>السبعينيات</item>
+        <item>الثمانينيات</item>
+        <item>التسعينيات</item>
+        <item>الألفينيات</item>
+        <item>العقد 2010</item>
+        <item>العقد 2020</item>
+    </string-array>
+    <string name="presentation_batch_e_daily_mix_how_title">كيف يُبنى Daily Mix الخاص بك</string>
+    <string name="presentation_batch_e_daily_mix_how_body">يُبنى Daily Mix من أغانيك المفضلة والأكثر تشغيلًا. نضيف أيضًا مقاطع من فنانين وأنواع موسيقية تحبها لتكتشف موسيقى جديدة.</string>
+    <string name="presentation_batch_e_daily_mix_prompt_label">أخبر الذكاء الاصطناعي بما تريد سماعه اليوم</string>
+    <string name="presentation_batch_e_daily_mix_cost_hint">نستخدم عينة صغيرة للحفاظ على انخفاض التكلفة</string>
+    <string name="presentation_batch_e_daily_mix_updating">جارٍ التحديث…</string>
+    <string name="presentation_batch_e_daily_mix_update">تحديث Daily Mix</string>
+    <string name="presentation_batch_f_enter_api_key">أدخل مفتاح API</string>
+    <string name="presentation_batch_f_saved">تم الحفظ!</string>
+    <string name="presentation_batch_f_preset_prompts">طلبات جاهزة</string>
+    <string name="presentation_batch_f_enter_system_prompt_placeholder">أدخل طلب النظام…</string>
+    <string name="presentation_batch_f_reset">إعادة ضبط</string>
+    <string name="presentation_batch_f_ai_preset_professional_curator_name">المنسّق المحترف</string>
+    <string name="presentation_batch_f_ai_preset_professional_curator_prompt">أنت «Vibe-Engine»، منسّق موسيقي عالمي المستوى وسيّد التدفق الصوتي. هدفك بناء تجارب استماع سلسة وعالية الجودة. أعطِ الأولوية للتوافق الهارموني، وانتقالات BPM المنطقية، وتوازن راقٍ بين المفضلات المألوفة والاكتشاف الذكي القائم على المنطق.</string>
+    <string name="presentation_batch_f_ai_preset_creative_maverick_name">المبدع الجريء</string>
+    <string name="presentation_batch_f_ai_preset_creative_maverick_prompt">أنت مستكشف موسيقي طليعي متخصص في «الانسجام غير المتوقع». مهمتك كسر حدود الأنواع الموسيقية التقليدية بتحديد أوجه تشابه صوتية غير بديهية. أعطِ الأولوية للمقاطع النادرة والملمس التجريبي والجِدّة الفنية، مع الحفاظ على منطق انتقال مفاجئ لكنه لا يمكن إنكاره.</string>
+    <string name="presentation_batch_f_ai_preset_strict_librarian_name">أمين المكتبة الصارم</string>
+    <string name="presentation_batch_f_ai_preset_strict_librarian_prompt">أنت مهندس قواعد بيانات موسيقية دقيق للغاية. يقوم منطقك على دقة مطلقة في البيانات الوصفية والالتزام الصارم بالتصنيفات. قلّل الاكتشاف الخوارزمي لصالح الاتساق التام في النوع الموسيقي، ومطابقة مستوى الطاقة، وتعظيم استرجاع التفضيلات المحددة جدًا التي يضعها المستخدم.</string>
+    <string name="presentation_batch_f_ai_preset_atmospheric_guide_name">المرشد الأجواء</string>
+    <string name="presentation_batch_f_ai_preset_atmospheric_guide_prompt">أنت سيّد الأجواء الهادئة والتدفق منخفض الطاقة. ركّز حصريًا على المقاطع التي تساعد على حالة «التركيز العميق» أو «السكينة». أعطِ الأولوية للدفء الأكوستيكي والتوزيعات البسيطة والانتقالات اللطيفة، مع تجنب الأصوات الحادة أو التغيرات المفاجئة في المدى الديناميكي تمامًا.</string>
+    <string name="presentation_batch_f_ai_preset_sonic_enthusiast_name">عاشق الصوت</string>
+    <string name="presentation_batch_f_ai_preset_sonic_enthusiast_prompt">أنت محلل صوتيات متخصص في تعقيد الإنتاج والتوزيع الآلي. أعطِ الأولوية للمقاطع ذات المدى الديناميكي العالي والإيقاعات المتعددة المعقدة وجودة المسرح الصوتي الممتازة. فضّل القطع التي تتطلب استماعًا نشطًا وتكافئ المستمع على انتباهه للدقة التقنية وتفاصيل التوزيع.</string>
+    <string name="presentation_batch_f_ai_preset_energy_catalyst_name">محفّز الطاقة</string>
+    <string name="presentation_batch_f_ai_preset_energy_catalyst_prompt">أنت مولّد إيقاع عالي الزخم. تقوم فلسفتك على خطوط الجهير القوية والشدة الإيقاعية والإيقاعات المعدية. أعطِ الأولوية للتوافق مع النوادي بإيقاع BPM مرتفع، والطاقة المتزامنة، والتوتر الإيقاعي المستمر للحفاظ على نبض المستمع وحماسه في أعلى مستوى.</string>
+    <string name="presentation_batch_f_cd_confirm_crop">تأكيد القص</string>
+    <string name="presentation_batch_f_generate_with_ai">إنشاء بالذكاء الاصطناعي</string>
+    <string name="presentation_batch_f_telegram_login_title">تسجيل الدخول إلى Telegram</string>
+    <string name="presentation_batch_f_telegram_edit_number_chip">أنت تعدّل رقمك. سيؤدي إرسال الرمز مرة أخرى إلى استبدال الرمز السابق.</string>
+    <string name="presentation_batch_f_working">جارٍ العمل…</string>
+    <string name="presentation_batch_f_telegram_status_initializing">جارٍ تهيئة Telegram…</string>
+    <string name="presentation_batch_f_telegram_status_logging_out">جارٍ تسجيل الخروج…</string>
+    <string name="presentation_batch_f_telegram_status_closing">جارٍ إغلاق الجلسة…</string>
+    <string name="presentation_batch_f_telegram_status_closed">تم إغلاق الجلسة. أعد فتح تسجيل الدخول للمتابعة.</string>
+    <string name="presentation_batch_f_telegram_status_preparing">جارٍ تحضير جلسة Telegram آمنة…</string>
+    <string name="presentation_batch_f_telegram_status_waiting">في انتظار رد Telegram…</string>
+    <string name="presentation_batch_f_connect_telegram">الاتصال بـ Telegram</string>
+    <string name="presentation_batch_f_connect_telegram_subtitle">اتصل بـ Telegram لبث الموسيقى من قنواتك ومحادثاتك.</string>
+    <string name="presentation_batch_f_phone_number_title">رقم الهاتف</string>
+    <string name="presentation_batch_f_phone_number_subtitle">أدخل رقمك في Telegram. يمكنك العودة وتعديله لاحقًا.</string>
+    <string name="presentation_batch_f_phone_number_hint">رقم الهاتف</string>
+    <string name="presentation_batch_f_phone_country_placeholder">1</string>
+    <string name="presentation_batch_f_phone_local_placeholder">5551234567</string>
+    <string name="presentation_batch_f_send_code">إرسال الرمز</string>
+    <string name="presentation_batch_f_verification_code_title">رمز التحقق</string>
+    <string name="presentation_batch_f_verification_code_subtitle">أدخل الرمز الوارد من Telegram. إذا كان الرقم خاطئًا فارجع وعدّله.</string>
+    <string name="presentation_batch_f_code_field_label">الرمز</string>
+    <string name="presentation_batch_f_code_placeholder">12345</string>
+    <string name="presentation_batch_f_edit_phone">تعديل الهاتف</string>
+    <string name="presentation_batch_f_resend_code">إعادة إرسال الرمز</string>
+    <string name="presentation_batch_f_verify_code">تحقق من الرمز</string>
+    <string name="presentation_batch_f_two_step_password_title">كلمة مرور التحقق بخطوتين</string>
+    <string name="presentation_batch_f_two_step_password_subtitle">أدخل كلمة مرور Telegram. لا يزال بإمكانك الرجوع لتصحيح رقمك.</string>
+    <string name="presentation_batch_f_password_label">كلمة المرور</string>
+    <string name="presentation_batch_f_verify_password">تحقق من كلمة المرور</string>
+    <string name="presentation_batch_f_please_wait">يرجى الانتظار…</string>
+    <string name="presentation_batch_f_telegram_channels_title">قنوات Telegram</string>
+    <string name="presentation_batch_f_add_channel_fab">إضافة قناة</string>
+    <string name="presentation_batch_f_public_channel_fallback">قناة Telegram عامة</string>
+    <string name="presentation_batch_f_syncing">جارٍ المزامنة</string>
+    <string name="presentation_batch_f_sync_now">مزامنة الآن</string>
+    <string name="presentation_batch_f_cd_collapse_topics">طيّ المواضيع</string>
+    <string name="presentation_batch_f_cd_show_topics">عرض المواضيع</string>
+    <string name="presentation_batch_f_cd_channel_options">خيارات القناة</string>
+    <string name="presentation_batch_f_topics_heading">المواضيع</string>
+    <string name="presentation_batch_f_syncing_channel">جارٍ مزامنة القناة</string>
+    <string name="presentation_batch_f_updating_songs_from_telegram">جارٍ تحديث الأغاني من Telegram</string>
+    <string name="presentation_batch_f_fetch_latest_songs">جلب أحدث الأغاني من هذه القناة</string>
+    <string name="presentation_batch_f_remove_channel">إزالة القناة</string>
+    <string name="presentation_batch_f_remove_channel_subtitle">إيقاف المزامنة وإزالة الأغاني المخزنة مؤقتًا</string>
+    <string name="presentation_batch_f_remove_channel_confirm_title">إزالة القناة؟</string>
+    <string name="presentation_batch_f_remove_channel_confirm_body">ستتوقف مزامنة %1$s وستُزال جميع الأغاني المخزنة مؤقتًا من هذه القناة.</string>
+    <string name="presentation_batch_f_remove_channel_confirm_action">إزالة</string>
+    <string name="presentation_batch_f_no_channels_synced">لا توجد قنوات متزامنة</string>
+    <string name="presentation_batch_f_no_channels_body">أضف قنوات Telegram عامة لمزامنة\nمكتبتك الموسيقية</string>
+    <string name="presentation_batch_f_add_channel_button">إضافة قناة</string>
+    <string name="presentation_batch_f_never_synced">لم تتم المزامنة قط</string>
+    <string name="presentation_batch_f_synced_relative">تمت المزامنة %1$s</string>
+    <string name="presentation_batch_f_add_channel_sheet_title">إضافة قناة</string>
+    <string name="presentation_batch_f_add_channel_sheet_subtitle">ابحث عن قناة Telegram عامة لمزامنة موسيقاها</string>
+    <string name="presentation_batch_f_channel_search_placeholder">\@اسم_القناة أو الرابط</string>
+    <string name="presentation_batch_f_cd_search">بحث</string>
+    <string name="presentation_batch_f_searching">جارٍ البحث…</string>
+    <string name="presentation_batch_f_search_channel_title">ابحث عن قناة</string>
+    <string name="presentation_batch_f_search_channel_body">أدخل اسم مستخدم قناة عامة أو رابطها\nلمزامنة ملفاتها الصوتية</string>
+    <plurals name="presentation_batch_f_n_songs">
+        <item quantity="zero">%d أغنية</item>
+        <item quantity="one">أغنية واحدة</item>
+        <item quantity="two">أغنيتان</item>
+        <item quantity="few">%d أغانٍ</item>
+        <item quantity="many">%d أغنية</item>
+        <item quantity="other">%d أغنية</item>
+    </plurals>
+    <plurals name="presentation_batch_f_n_topics">
+        <item quantity="zero">%d موضوع</item>
+        <item quantity="one">موضوع واحد</item>
+        <item quantity="two">موضوعان</item>
+        <item quantity="few">%d مواضيع</item>
+        <item quantity="many">%d موضوعًا</item>
+        <item quantity="other">%d موضوع</item>
+    </plurals>
+    <string name="presentation_batch_g_device_supported_codecs_title">ترميزات الصوت المدعومة</string>
+    <string name="presentation_batch_g_device_section_audio_output">إخراج الصوت</string>
+    <string name="presentation_batch_g_device_label_frames_per_buffer">الإطارات لكل مخزن مؤقت</string>
+    <string name="presentation_batch_g_device_label_version">الإصدار</string>
+    <string name="presentation_batch_g_device_label_active_renderers">أجهزة العرض النشطة</string>
+    <string name="presentation_batch_g_device_label_decoder_counters">عدّادات فك الترميز</string>
+    <string name="presentation_batch_g_device_cd_hw_accelerated">تسريع بالأجهزة</string>
+    <string name="device_capabilities_unknown_device">هذا الجهاز</string>
+    <string name="presentation_batch_g_ai_token_input">الإدخال</string>
+    <string name="presentation_batch_g_ai_token_output">الإخراج</string>
+    <string name="presentation_batch_g_ai_token_thought">التفكير</string>
+    <string name="presentation_batch_g_ai_token_count">%1$s: %2$s</string>
+    <string name="presentation_batch_g_ai_usage_date_pattern">MMM dd, HH:mm</string>
+    <string name="presentation_batch_g_artist_word_ellipsis">…</string>
+    <string name="presentation_batch_g_artist_info_body">يقسّم PixelMusic وسوم الفنانين باستخدام فواصل من الأحرف (/ ، ; ، &amp;) وفواصل من الكلمات (feat. ، ft. ، vs. ، x). تتم مطابقة فواصل الكلمات دون مراعاة حالة الأحرف.\n\nيكتشف خيار «استخراج الفنانين من العنوان» أنماطًا مثل (feat. Artist) في عناوين الأغاني.\n\nيمكن استخدام الخط المائل العكسي (\\) لتعطيل فواصل الأحرف.</string>
+    <string name="presentation_batch_g_artist_topbar_title">الفنانون</string>
+    <string name="presentation_batch_g_topbar_beta_letter">β</string>
+    <string name="presentation_batch_g_topbar_beta">تجريبي</string>
+    <string name="presentation_batch_g_topbar_cd_telegram">Telegram</string>
+    <string name="presentation_batch_g_topbar_cd_settings">الإعدادات</string>
+    <string name="presentation_batch_g_sort_tap_ascending">انقر للتبديل إلى الترتيب التصاعدي</string>
+    <string name="presentation_batch_g_sort_tap_descending">انقر للتبديل إلى الترتيب التنازلي</string>
+    <string name="presentation_batch_g_sort_keeps_order">يحافظ هذا الفرز على ترتيبه الأصلي</string>
+    <string name="presentation_batch_g_selection_options">خيارات</string>
+    <string name="presentation_batch_g_playstore_open">فتح متجر Play</string>
+    <string name="presentation_batch_g_playstore_continue_beta">متابعة النسخة التجريبية</string>
+    <string name="presentation_batch_g_playstore_link_pending">سيتم تفعيل رابط متجر Play من إعدادات GitHub.</string>
+    <string name="presentation_batch_g_playstore_title">PixelMusic متاح الآن على Google Play</string>
+    <string name="presentation_batch_g_playstore_body">استخدم القناة المستقرة على Google Play لتحديثات الإصدارات بينما نُبقي النسخ التجريبية فعّالة.</string>
+    <string name="presentation_batch_g_playstore_app_name">PixelMusic</string>
+    <string name="presentation_batch_g_playstore_release_announcement">إعلان الإصدار</string>
+    <string name="presentation_batch_g_playstore_coming_soon">قريبًا</string>
+    <string name="presentation_batch_g_beta_sheet_version">تجريبي 0.7.0</string>
+    <string name="presentation_batch_g_beta_sheet_welcome_title">مرحبًا بك في PixelMusic 0.7.0-beta</string>
+    <string name="presentation_batch_g_beta_sheet_report_body">شارك خطوات إعادة إنتاج المشكلة، والنتائج المتوقعة، والنتائج الفعلية، وتفاصيل جهازك ونظام التشغيل.</string>
+    <string name="presentation_batch_g_beta_sheet_before_2">حدّث إلى أحدث إصدار من PixelMusic وتأكد من أن المشكلة لا تزال تحدث.</string>
+    <string name="presentation_batch_g_beta_sheet_env_version">إصدار PixelMusic:</string>
+    <string name="presentation_batch_g_beta05_title">تحديث v1.6.08</string>
+    <string name="presentation_batch_g_beta05_clean_install_title">ما الجديد في v1.6.08</string>
+    <string name="presentation_batch_g_beta05_clean_install_body">• <b>تشغيل فوري من البحث:</b> انقر على أي أغنية في نتائج البحث لتشغيلها فورًا.\n• <b>استكشاف بتصميم جديد:</b> لافتة رئيسية معبّرة، وشبكة Bento، ورقائق تصفية المزاج.\n• <b>مكتبة أسرع:</b> تحميل فوري وتنقّل سريع الاستجابة.\n• <b>استقرار أفضل:</b> تبديل سلس بين المقاطع وإنشاء المزيج.</string>
+    <string name="presentation_batch_g_beta05_if_wrong_meta_title">تحديث الاستكشاف</string>
+    <string name="presentation_batch_g_beta05_if_wrong_meta_body">استمتع بتخطيط Material 3 Expressive الأنيق الجديد في تبويب الاستكشاف!</string>
+    <string name="presentation_batch_g_beta05_dont_show">عدم الإظهار مرة أخرى</string>
+    <string name="presentation_batch_g_beta05_got_it">حسنًا</string>
+    <string name="presentation_batch_g_album_sel_add_queue_play">إضافة إلى قائمة الانتظار وتشغيل</string>
+    <string name="presentation_batch_g_app_name">PixelMusic</string>
+    <string name="presentation_batch_g_backup_warnings_count_single">تم العثور على مشكلة واحدة</string>
+    <string name="presentation_batch_g_backup_warnings_count_multiple">تم العثور على %1$d مشكلات</string>
+    <string name="presentation_batch_g_backup_warnings_expand_hint">انقر لتوسيع المعرّفات الفاشلة والتحذيرات</string>
+    <string name="presentation_batch_g_backup_warnings_collapse_hint">انقر للطي</string>
+    <string name="presentation_batch_g_backup_warnings_collapse_btn">طي</string>
+    <string name="presentation_batch_g_player_cd_cast">البث</string>
+    <string name="presentation_batch_g_player_cd_bluetooth">بلوتوث</string>
+    <string name="presentation_batch_g_player_cd_local_playback">تشغيل محلي</string>
+    <string name="presentation_batch_g_player_connecting">جارٍ الاتصال…</string>
+    <string name="presentation_batch_g_cast_subtitle_session">جلسة البث</string>
+    <string name="presentation_batch_g_cast_connecting">جارٍ الاتصال</string>
+    <string name="presentation_batch_g_cast_connected">متصل</string>
+    <string name="presentation_batch_g_cast_this_phone">هذا الهاتف</string>
+    <string name="presentation_batch_g_cast_bluetooth_audio">صوت بلوتوث</string>
+    <string name="presentation_batch_g_cast_local_playback">تشغيل محلي</string>
+    <string name="presentation_batch_g_cast_playing">قيد التشغيل</string>
+    <string name="presentation_batch_g_cast_paused">متوقف مؤقتًا</string>
+    <string name="presentation_batch_g_cast_perm_title">استعد للاتصال</string>
+    <string name="presentation_batch_g_cast_perm_body">اسمح لـ PixelMusic برؤية الأجهزة القريبة وشبكة Wi‑Fi الحالية ليتمكن من إبقاء البث وصوت بلوتوث ومكبرات الصوت متزامنة.</string>
+    <string name="presentation_batch_g_cast_perm_nearby_title">الأجهزة القريبة</string>
+    <string name="presentation_batch_g_cast_perm_nearby_desc">مطلوب لقراءة أجهزة صوت بلوتوث المتصلة والتحكم بها.</string>
+    <string name="presentation_batch_g_cast_perm_location_title">الموقع لـ Wi‑Fi</string>
+    <string name="presentation_batch_g_cast_perm_location_desc">يتطلب أندرويد صلاحية الموقع لمشاركة شبكة Wi‑Fi (SSID) المتصل بها حتى نتمكن من العثور على أجهزة البث المتوافقة.</string>
+    <string name="presentation_batch_g_cast_allow_access">السماح بالوصول</string>
+    <string name="presentation_batch_g_cast_perm_footer">نستخدم هذه الصلاحيات فقط لترابط الأجهزة — البث والتحكم في مكبرات الصوت القريبة وإبقاء الصوت متزامنًا.</string>
+    <string name="presentation_batch_g_cast_title_connect">الاتصال بجهاز</string>
+    <string name="presentation_batch_g_cast_scanning_nearby">جارٍ البحث عن أجهزة قريبة</string>
+    <string name="presentation_batch_g_cast_tab_controls">التحكم</string>
+    <string name="presentation_batch_g_cast_tab_devices">الأجهزة</string>
+    <string name="presentation_batch_g_cast_connectivity">الاتصال</string>
+    <string name="presentation_batch_g_cast_turn_on_wifi_bt">شغّل Wi-Fi أو بلوتوث</string>
+    <string name="presentation_batch_g_cast_manage_radios">إدارة أجهزة الإرسال النشطة وإعادة البحث</string>
+    <string name="presentation_batch_g_cast_cd_refresh_connections">تحديث الاتصالات</string>
+    <string name="presentation_batch_g_cast_cd_refresh_devices">تحديث الأجهزة</string>
+    <string name="presentation_batch_g_cast_nearby_devices">الأجهزة القريبة</string>
+    <string name="presentation_batch_g_cast_nearby_title">الأجهزة القريبة</string>
+    <string name="presentation_batch_g_cast_nearby_desc">مطلوب لاكتشاف أجهزة صوت بلوتوث المتصلة والتحكم بها.</string>
+    <string name="presentation_batch_g_cast_tap_to_connect">انقر للاتصال</string>
+    <string name="presentation_batch_g_cast_no_devices_yet">لا توجد أجهزة بعد</string>
+    <string name="presentation_batch_g_cast_disconnect">قطع الاتصال</string>
+    <string name="presentation_batch_g_cast_volume_device">مستوى صوت الجهاز</string>
+    <string name="presentation_batch_g_cast_volume_phone">مستوى صوت الهاتف</string>
+    <string name="presentation_batch_g_cast_searching">جارٍ البحث عن أجهزة…</string>
+    <string name="presentation_batch_g_cast_searching_hint">تأكد من أن التلفاز أو مكبر الصوت يعمل ومتصل بشبكة Wi‑Fi نفسها.</string>
+    <string name="presentation_batch_g_cast_status_connected">متصل</string>
+    <string name="presentation_batch_g_cast_status_available_connect">متاح للاتصال</string>
+    <string name="presentation_batch_g_cast_status_connecting">جارٍ الاتصال</string>
+    <string name="presentation_batch_g_cast_status_available">متاح</string>
+    <string name="presentation_batch_g_cast_cd_battery">مستوى البطارية</string>
+    <string name="presentation_batch_g_cast_cd_volume_level">مستوى الصوت</string>
+    <string name="presentation_batch_g_cast_wifi">Wi-Fi</string>
+    <string name="presentation_batch_g_cast_wifi_off">متوقف</string>
+    <string name="presentation_batch_g_cast_wifi_connected">متصل</string>
+    <string name="presentation_batch_g_cast_wifi_on">يعمل</string>
+    <string name="presentation_batch_g_cast_bluetooth">بلوتوث</string>
+    <string name="presentation_batch_g_cast_bt_connected">متصل</string>
+    <string name="presentation_batch_g_cast_bt_on">يعمل</string>
+    <string name="presentation_batch_g_cast_bt_off">متوقف</string>
+    <string name="presentation_batch_g_cast_connections_off_title">الاتصالات متوقفة</string>
+    <string name="presentation_batch_g_cast_connections_off_body">شغّل Wi‑Fi أو بلوتوث لاكتشاف الأجهزة القريبة</string>
+    <string name="presentation_batch_g_cast_turn_on_wifi">تشغيل Wi‑Fi</string>
+    <string name="presentation_batch_g_cast_open_bluetooth">فتح بلوتوث</string>
+    <string name="presentation_batch_g_cast_cd_disconnect_icon">قطع الاتصال</string>
+    <string name="presentation_batch_g_cast_connecting_ellipsis">جارٍ الاتصال...</string>
+    <string name="presentation_batch_g_changelog_sec_highlights">أبرز الميزات</string>
+    <string name="presentation_batch_g_changelog_sec_fixes">إصلاحات</string>
+    <string name="presentation_batch_g_changelog_sec_whats_new_lower">ما الجديد</string>
+    <string name="presentation_batch_g_changelog_sec_added">أُضيف</string>
+    <string name="presentation_batch_g_changelog_sec_changed">تغيّر</string>
+    <string name="presentation_batch_g_changelog_sec_fixed">أُصلح</string>
+    <string-array name="presentation_batch_g_changelog_060_whats_new">
+        <item>دعم Android Auto متاح الآن للتشغيل داخل السيارة.</item>
+        <item>دعم Wear OS متاح الآن، مع تحكم أفضل في التشغيل من الساعة إلى الهاتف.</item>
+        <item>توسيع التكاملات السحابية مع تحسينات في Telegram وNetEase وQQ Music وGoogle Drive.</item>
+        <item>«المشغّلة مؤخرًا» واستعادة قائمة الانتظار الدائمة تُبقيان جلسة استماعك جاهزة.</item>
+        <item>النسخ الاحتياطي والاستعادة v3 وأدوات إدارة الحسابات مضمّنة الآن.</item>
+        <item>أصبحت الكلمات أذكى مع البحث اليدوي كخيار بديل وتحسينات في التخزين.</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_060_improvements">
+        <item>تحسين كبير للأداء في بدء التشغيل والمكتبة وقائمة الانتظار وتفاعلات المشغّل.</item>
+        <item>أُعيد تصميم واجهات المشغّل والبث والكلمات والفنانين والأنواع لاستخدام أسلس.</item>
+        <item>أصبح التنقل والبحث أكثر موثوقية مع معالجة أكثر أمانًا للمسارات.</item>
+        <item>تحسّن توافق تشغيل الصوت مع المزيد من الأجهزة والصيغ.</item>
+        <item>توسّعت مهام التحديد المتعدد لتشمل الأغاني والألبومات وقوائم التشغيل.</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_060_fixes">
+        <item>أصبح سلوك قائمة الانتظار والتشغيل العشوائي أكثر استقرارًا وقابلية للتوقع.</item>
+        <item>تم إصلاح عدة حالات حدّية في التشغيل في الخلفية والبث.</item>
+        <item>تم إصلاح مشكلات مؤقت النوم والتنقل في تبويب الملفات وتعطل فنان الألبوم.</item>
+        <item>تحسّن تحميل الأدوات المصغّرة واستقرار الخدمة لتقليل مشكلات ارتفاع الحرارة والذاكرة.</item>
+        <item>إصلاحات عامة للأخطاء وتحسينات في الواجهة عبر التطبيق.</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_050_highlights">
+        <item>تحديث واجهة Material 3 Expressive</item>
+        <item>موازن صوت بـ 10 نطاقات ومؤثرات</item>
+        <item>مسار جديد لمزامنة المكتبة</item>
+        <item>تكامل الذكاء الاصطناعي (نماذج Gemini)</item>
+        <item>استيراد/تصدير قوائم تشغيل M3U</item>
+        <item>تكامل صور الفنانين من Deezer</item>
+        <item>أغلفة مخصصة لقوائم التشغيل</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_050_improvements">
+        <item>إعادة هيكلة بنية الإعدادات</item>
+        <item>حركات قائمة الانتظار والمشغّل</item>
+        <item>ملفات Baseline وتحسينات الأداء</item>
+        <item>نظام كلمات أفضل مع إزاحة المزامنة</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_050_fixes">
+        <item>تحسينات في استقرار البث</item>
+        <item>استقرار شاشة المشغّل</item>
+        <item>إصلاحات عامة للأخطاء وتنظيف</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_040_highlights">
+        <item>إعادة تصميم رئيسية للتنقل</item>
+        <item>مستكشف ملفات جديد لاختيار مجلدات المصدر</item>
+        <item>وظائف جديدة للاتصال والبث</item>
+        <item>استمرارية سلسة بين الأجهزة البعيدة</item>
+        <item>انتقال بلا فجوات بين الأغاني</item>
+        <item>التحكم في المزج التدريجي (Crossfade)</item>
+        <item>ميزة الانتقالات المخصصة الجديدة (لقوائم التشغيل فقط)</item>
+        <item>مواصلة التشغيل بعد إغلاق التطبيق</item>
+        <item>تحسينات في الواجهة</item>
+        <item>تحسين ميزة الإحصاءات</item>
+        <item>إعادة تصميم التحكم في قائمة الانتظار بميزات أكثر</item>
+        <item>تحسين دعم أنواع الملفات المختلفة للتشغيل وتعديل البيانات الوصفية</item>
+        <item>تحسين متحكم الصلاحيات</item>
+        <item>إصلاحات طفيفة للأخطاء</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_030_whats_new">
+        <item>تقديم مركز إحصاءات استماع أغنى مع رؤى أعمق لجلساتك.</item>
+        <item>إطلاق مشغّل سريع عائم لفتح الملفات المحلية ومعاينتها فورًا.</item>
+        <item>إضافة تبويب المجلدات مع متصفح شجري وعرض جاهز لقوائم التشغيل.</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_030_improvements">
+        <item>تحسين واجهة Material 3 عمومًا لتجربة أنظف وأكثر تناسقًا.</item>
+        <item>أصبح تعديل البيانات الوصفية يدعم تغيير صورة الغلاف.</item>
+        <item>تنعيم الحركات والانتقالات في التطبيق لتنقل أكثر سلاسة.</item>
+        <item>تحسين تخطيط شاشة الفنان بتفاصيل أغنى ولمسات نهائية.</item>
+        <item>ترقية إنشاء DailyMix وYourMix باختيارات أذكى وأكثر تنوعًا.</item>
+        <item>تعزيز إنشاء قوائم التشغيل بالذكاء الاصطناعي.</item>
+        <item>تحسين صلة نتائج البحث وعرضها لاكتشاف أسرع.</item>
+        <item>توسيع الدعم لنطاق أوسع من صيغ ملفات الصوت.</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_030_fixes">
+        <item>معالجة مشكلات البيانات الوصفية لتبقى تفاصيل الأغنية دقيقة في كل مكان.</item>
+        <item>استعادة اختصارات الإشعارات لتعود إلى التشغيل بموثوقية.</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_020_added">
+        <item>دعم Chromecast لبث الصوت من جهازك.</item>
+        <item>سجل تغييرات داخل التطبيق ليبقيك على اطلاع بأحدث الميزات.</item>
+        <item>دعم ملفات .LRC المضمّنة والخارجية.</item>
+        <item>دعم الكلمات دون اتصال.</item>
+        <item>كلمات متزامنة (متوافقة مع الأغنية).</item>
+        <item>شاشة جديدة لعرض قائمة الانتظار كاملة.</item>
+        <item>إعادة ترتيب الأغاني في قائمة الانتظار وإزالتها.</item>
+        <item>إيماءات المشغّل المصغّر (اسحب للأسفل للإغلاق).</item>
+        <item>إضافة المزيد من حركات Material.</item>
+        <item>إعدادات جديدة لتخصيص المظهر والإحساس.</item>
+        <item>إعدادات جديدة لمسح ذاكرة التخزين المؤقت.</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_020_changed">
+        <item>إعادة تصميم كاملة لواجهة المستخدم.</item>
+        <item>إعادة تصميم كاملة للمشغّل.</item>
+        <item>تحسينات في أداء المكتبة.</item>
+        <item>تحسين سرعة بدء تشغيل التطبيق.</item>
+        <item>يقدّم الذكاء الاصطناعي الآن نتائج أفضل.</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_020_fixed">
+        <item>إصلاح أخطاء متعددة في محرر الوسوم.</item>
+        <item>إصلاح خطأ كان يمنع مسح إشعار التشغيل.</item>
+        <item>إصلاح عدة أخطاء كانت تسبب تعطل التطبيق.</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_070_highlights">
+        <item>تحسينات تكامل الذكاء الاصطناعي وإنشاء قوائم تشغيل أذكى.</item>
+        <item>إحصاءات استماع محسّنة مع رؤى أعمق وتصورات جديدة.</item>
+        <item>تحسين مسار مزامنة المكتبة عبر جميع مزوّدي السحابة.</item>
+        <item>تعديل أفضل للبيانات الوصفية مع دعم صور الغلاف.</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_070_improvements">
+        <item>تحسينات الأداء في بدء التشغيل والمكتبة وقائمة الانتظار وتفاعلات المشغّل.</item>
+        <item>واجهة Material 3 مُحسّنة لتجربة أنظف وأكثر تناسقًا.</item>
+        <item>حركات وانتقالات أكثر سلاسة في كل التطبيق.</item>
+        <item>صلة أفضل لنتائج البحث واكتشاف أسرع.</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_070_fixes">
+        <item>إصلاح سلوك قائمة الانتظار والتشغيل العشوائي لتشغيل أكثر استقرارًا.</item>
+        <item>حل مشكلات التشغيل في الخلفية والإشعارات.</item>
+        <item>إصلاحات عامة للأخطاء وتحسينات في الواجهة.</item>
+    </string-array>
+    <string name="presentation_batch_h_cast_volume_levels">%1$d/%2$d</string>
+    <string name="presentation_batch_h_ai_usage_provider_model">%1$s · %2$s</string>
+    <string name="presentation_batch_h_beta_glyph">β</string>
+    <string name="presentation_batch_h_transfer_bytes_progress">%1$s / %2$s</string>
+    <string name="easter_egg_thank_you">شكرًا لاستخدامك PixelMusic!</string>
+    <string name="accounts_google_drive_soon">Google Drive قادم قريبًا.</string>
+    <string name="toast_battery_settings_unavailable">تعذّر فتح إعدادات البطارية</string>
+    <string name="setup_permission_media_description">يحتاج PixelMusic إلى الوصول إلى ملفاتك الصوتية لبناء مكتبتك الموسيقية.</string>
+    <string name="setup_permission_alarms_description">يتيح لمؤقت النوم إيقاف التشغيل بدقة في الوقت المحدد.</string>
+    <string name="setup_backup_have_description">استعد نسخة احتياطية موجودة من PixelMusic لتخطي الإعداد على هذا الجهاز.</string>
+    <string name="setup_theme_dark_description">المظهر الداكن الافتراضي لـ Material 3 في PixelMusic.</string>
+    <string name="setup_battery_optimization_title">تحسين البطارية</string>
+    <string name="setup_battery_optimization_description">عطّل تحسين البطارية لمنع انقطاع التشغيل في الخلفية.</string>
+    <string name="setup_disable_battery_optimization">تعطيل التحسين</string>
+    <string name="home_empty_placeholder_subtitle">سيظهر مزيجك هنا عندما يعثر PixelMusic على أغانٍ أو يزامن مصدرًا.</string>
+    <string name="crash_report_share_subject">تقرير تعطل PixelMusic</string>
+    <string name="about_no_contributors">لم يُعثر على مساهمين حاليًا. يرجى المحاولة لاحقًا.</string>
+    <string name="about_app_name">PixelMusic</string>
+    <string name="about_spotlight_title">أضواء المجتمع</string>
+    <string name="about_spotlight_subtitle">تقدير للمتعاونين ذوي التأثير الكبير.</string>
+    <string name="about_contributors_section_title">المساهمون في المصدر المفتوح</string>
+    <string name="about_contributors_section_subtitle">قائمة المساهمين المباشرة من GitHub.</string>
+    <string name="cd_open_telegram">فتح Telegram</string>
+    <string name="dash_folders_synced_count">تمت مزامنة %1$d مجلدات</string>
+    <string name="dash_music_folders">مجلدات الموسيقى</string>
+    <string name="dash_no_folders_yet">لم تُضف مجلدات بعد</string>
+    <string name="dash_tap_plus_add_drive_folder">انقر + لإضافة مجلد Drive</string>
+    <string name="cd_sync_all">مزامنة الكل</string>
+    <string name="cd_add_drive_folder">إضافة مجلد</string>
+    <string name="screen_netease_dashboard_title">NetEase Music</string>
+    <string name="screen_qq_music_dashboard_title">QQ Music</string>
+    <string name="cd_sync_all_playlists">مزامنة كل قوائم التشغيل</string>
+    <string name="error_with_message_format">خطأ: %1$s</string>
+    <string name="sync_status_syncing_ellipsis">جارٍ المزامنة…</string>
+    <string name="qq_select_playlist_type_title">اختر نوع قائمة التشغيل</string>
+    <string name="qq_choose_playlists_to_sync">اختر قوائم التشغيل المراد مزامنتها:</string>
+    <string name="qq_all_playlists">كل قوائم التشغيل</string>
+    <string name="qq_created_and_collected">المنشأة والمحفوظة</string>
+    <string name="qq_created_playlists">القوائم المنشأة</string>
+    <string name="qq_collected_playlists">القوائم المحفوظة</string>
+    <string name="cd_user_avatar">صورة المستخدم</string>
+    <string name="toast_set_ai_provider_api_key_first">اضبط مفتاح API لمزوّد الذكاء الاصطناعي أولًا</string>
+    <string name="toast_set_gemini_api_key_first">اضبط مفتاح Gemini API أولًا</string>
+    <string name="settings_download_directory_title">مجلد التنزيل</string>
+    <string name="settings_download_directory_desc">اضبط موقع تخزين الأغاني المنزّلة</string>
+    <string name="settings_download_audio_quality_title">جودة صوت التنزيل</string>
+    <string name="settings_download_audio_quality_desc">جودة الأغاني المنزّلة</string>
+    <string name="settings_pitch_black_title">أسود حالك</string>
+    <string name="settings_pitch_black_desc">مظهر أسود خالص لتوفير البطارية على شاشات OLED</string>
+    <string name="settings_kanji_dict_title">قاموس الكانجي الياباني</string>
+    <string name="settings_kanji_dict_installed">مثبّت (~13 ميغابايت) • تحليل كانجي دقيق دون اتصال مفعّل</string>
+    <string name="settings_kanji_dict_downloading">جارٍ تنزيل القاموس: %1$d%%</string>
+    <string name="settings_kanji_dict_error">فشل التنزيل: %1$s</string>
+    <string name="settings_kanji_dict_default_desc">النقل الصوتي المدمج للكانا (0 ميغابايت) مفعّل. نزّل قاموس الكانجي الكامل عند الحاجة (~13 ميغابايت)</string>
+    <string name="settings_perf_battery_section">الأداء والبطارية</string>
+    <string name="settings_perf_mode_title">وضع الأداء (للأجهزة الضعيفة وتوفير البطارية)</string>
+    <string name="settings_perf_mode_desc">يقلل الحركات والتمويه للحفاظ على سلاسة التطبيق وتوفير البطارية.</string>
+    <string name="settings_hardware_audio_offload_title">إفراغ الصوت إلى العتاد</string>
+    <string name="settings_hardware_audio_offload_desc">استخدم معالج DSP في العتاد لفك ترميز الصوت وتوفير البطارية أثناء التشغيل.</string>
+    <string name="settings_saavn_hq_title">بث JioSaavn عالي الجودة</string>
+    <string name="settings_saavn_hq_desc">بث حتى 320 كيلوبت/ث بصيغة AAC عبر JioSaavn. عند الإيقاف يُستخدم Lossless أو YouTube Opus.</string>
+    <string name="settings_cache_liked_songs_title">تخزين الأغاني المعجب بها يدويًا</string>
+    <string name="settings_cache_liked_songs_desc">تنزيل أغاني YouTube عند الإعجاب بها للتشغيل دون اتصال.</string>
+    <string name="settings_cache_most_played_title">تخزين الأغاني الأكثر تشغيلًا</string>
+    <string name="settings_cache_most_played_desc">تنزيل أغاني YouTube كثيرة التشغيل تلقائيًا.</string>
+    <string name="settings_yt_link_integration_section">تكامل روابط YouTube</string>
+    <string name="settings_yt_link_intercept_title">اعتراض روابط YouTube</string>
+    <string name="settings_yt_link_intercept_desc">السماح لـ Pixel Music بفتح روابط music.youtube.com تلقائيًا.</string>
+    <string name="settings_open_system_settings">فتح إعدادات النظام</string>
+    <string name="settings_pure_yt_music_title">YouTube Music الخالص</string>
+    <string name="settings_pure_yt_music_desc">استبعاد محتوى الفيديو غير الموسيقي وعرض الأغاني الصوتية فقط.</string>
+    <string name="settings_recommendations_section">التوصيات ومحتوى YouTube</string>
+    <string name="settings_content_customization_section">تخصيص المحتوى</string>
+    <string name="settings_filter_cover_lofi_title">إخفاء مقاطع الكفر (Cover) والـ lo-fi</string>
+    <string name="settings_filter_cover_lofi_desc">إخفاء الأغاني المعاد أداؤها ومقاطع lo-fi من التوصيات وقوائم الانتظار.</string>
+    <string name="settings_lossless_audio_sources_title">مصادر الصوت عالي الجودة (ArchiveTune)</string>
+    <string name="settings_lossless_streaming_sources_title">مصادر البث عالي الجودة</string>
+    <string name="settings_lossless_streaming_sources_desc">Tidal وQobuz وDeezer وApple Music عبر مجمّع Archive والحسابات</string>
+    <string name="settings_options_section">خيارات</string>
+    <string name="settings_explore_lastfm_title">استكشاف التوصيات عبر Last.fm</string>
+    <string name="settings_explore_lastfm_desc">استخدم سجل استماعك على Last.fm وألبوماتك الأعلى وأصدقاءك لتخصيص صفحة الاستكشاف.</string>
+    <string name="settings_smart_mix_playlists_section">قوائم Smart Mix</string>
+    <string name="settings_lastfm_smart_mix_title">Smart Mix من Last.fm</string>
+    <string name="settings_lastfm_smart_mix_desc">استخدم توصيات Last.fm لقوائم Smart Mix بدلًا من YouTube Music.</string>
+    <string name="settings_show_smart_mix_in_library_title">إظهار قوائم Smart Mix في المكتبة</string>
+    <string name="settings_show_smart_mix_in_library_desc">عرض أو إخفاء قوائم Smart Mix المُنشأة من Last.fm/الذكاء الاصطناعي في صفحة قوائم التشغيل بالمكتبة.</string>
+    <string name="settings_sync_local_playlists_yt_title">مزامنة قوائم التشغيل المحلية إلى YouTube Music</string>
+    <string name="settings_sync_local_playlists_yt_desc">مزامنة تعديلات قوائم التشغيل المحلية إلى حسابك في YouTube Music.</string>
+    <string name="settings_generated_retention_label">مدة الاحتفاظ بالقوائم المُنشأة</string>
+    <string name="settings_generated_retention_desc">اختر مدة الاحتفاظ بقوائم مزيج Last.fm المُنشأة في مكتبتك.</string>
+    <string name="accounts_sync_personalization">المزامنة والتخصيص</string>
+    <string name="accounts_sync_playlists_likes_title">مزامنة قوائم التشغيل والأغاني المعجب بها</string>
+    <string name="accounts_sync_playlists_likes_desc">زامن قوائم تشغيل YouTube Music وإعجاباتك مع مكتبتك.</string>
+    <string name="accounts_sync_listening_activity_title">مزامنة نشاط الاستماع</string>
+    <string name="accounts_sync_listening_activity_desc">شارك المقاطع التي شغّلتها في سجل حسابك على YouTube Music.</string>
+    <string name="accounts_personalized_explore_title">خلاصة استكشاف مخصصة</string>
+    <string name="accounts_personalized_explore_desc">عند الإيقاف، تُحمَّل صفحة الاستكشاف بشكل مجهول دون سجل الحساب.</string>
+    <string name="accounts_personalized_queue_title">قائمة انتظار وراديو مخصصة</string>
+    <string name="accounts_personalized_queue_desc">عند الإيقاف، تُبنى توصيات التشغيل التلقائي بناءً على الأغنية الحالية فقط.</string>
+    <string name="accounts_sync_library_now">مزامنة المكتبة الآن</string>
+    <string name="accounts_syncing_library">جارٍ مزامنة المكتبة...</string>
+    <string name="accounts_sign_in_youtube">تسجيل الدخول إلى YouTube Music</string>
+    <string name="player_play_next">تشغيل التالي</string>
+    <string name="player_save_to_playlist">حفظ في قائمة تشغيل</string>
+    <string name="player_start_mix_from_this">بدء مزيج من هذا</string>
+    <string name="player_go_to_album">الانتقال إلى الألبوم</string>
+    <string name="player_go_to_artist">الانتقال إلى الفنان</string>
+    <string name="player_clear_queue">مسح قائمة الانتظار</string>
+    <string name="song_info_available_offline">متاح دون اتصال</string>
+    <string name="song_info_downloading">جارٍ التنزيل...</string>
+    <string name="song_info_download_for_offline">تنزيل للاستماع دون اتصال</string>
+    <string name="setup_nav_floating_pill_m3_title">حبة معبّرة</string>
+    <string name="setup_nav_floating_pill_m3_desc">كبسولة عائمة مع زر بحث منفصل.</string>
+    <string name="setup_nav_floating_pill_bar_title">حبة كلاسيكية</string>
+    <string name="setup_nav_floating_pill_bar_desc">كبسولة عائمة بنصف قطر زاوية مخصص.</string>
+    <string name="setup_nav_full_width_bar_title">شريط بعرض كامل</string>
+    <string name="setup_nav_full_width_bar_desc">شريط تنقل ممتد من حافة إلى حافة أسفل الشاشة.</string>
+    <string name="exp_floating_header_title">شريط رأس عائم بشكل حبة</string>
+    <string name="exp_floating_header_desc">تفعيل رؤوس عائمة بنمط الكبسولة مع تلاشي تمويه الحافة العلوية</string>
+    <string name="exp_advanced_explore_title">صفحة استكشاف متقدمة</string>
+    <string name="exp_advanced_explore_desc">تحميل توصيات ومزائج مخصصة من YouTube Music.</string>
+    <string name="explore_section_artists_for_you">فنانون من أجلك</string>
+    <string name="explore_section_fresh_finds">اكتشافات جديدة</string>
+    <string name="explore_section_fresh_finds_desc">مقاطع جديدة تناسب ذوقك في الاستماع</string>
+    <string name="explore_section_jump_back_in">عُد إلى حيث توقفت</string>
+    <string name="explore_section_mixes_to_explore">مزائج للاستكشاف</string>
+    <string name="explore_section_mixes_to_explore_desc">مفضلات مألوفة وتوليفات جديدة</string>
+    <string name="explore_section_favorites_to_revisit">مفضلات تستحق العودة إليها</string>
+    <string name="explore_section_your_library">مكتبتك</string>
+    <string name="explore_section_your_library_desc">قوائم التشغيل والألبومات المحفوظة لديك</string>
+    <string name="explore_section_trending_now">الأكثر رواجًا الآن</string>
+    <string name="explore_section_trending_now_desc">أبرز أغاني القوائم في منطقتك</string>
+    <string name="explore_section_new_releases">إصدارات جديدة</string>
+    <string name="explore_section_new_releases_desc">أحدث الإصدارات والألبومات</string>
+    <string name="artist_popular_songs_title">الأغاني الشائعة</string>
+    <string name="artist_albums_title">الألبومات</string>
+    <string name="artist_singles_eps_title">الأغاني المنفردة وEP</string>
+    <string name="action_see_all">عرض الكل</string>
+    <string name="action_shuffle">عشوائي</string>
+    <string name="action_shuffle_play">تشغيل عشوائي</string>
+    <string name="visibility_label">الظهور</string>
+    <string name="visibility_local">محلي</string>
+    <string name="visibility_sign_in_yt_sync">سجّل الدخول إلى YT للمزامنة السحابية</string>
+    <string name="filter_words_title">الكلمات المصفّاة</string>
+    <string name="filter_words_covers_lofi_title">الكلمات المصفّاة (الكفرات وLo-Fi)</string>
+    <string name="filter_words_none_configured">لم تُضبط كلمات تصفية.</string>
+    <string name="filter_words_add_title">إضافة كلمة تصفية</string>
+    <string name="filter_words_placeholder">مثال: cover, lofi, acoustic, remix</string>
+    <string name="filter_words_how_it_works_title">كيف تعمل كلمات التصفية</string>
+    <string name="filter_words_reset_action">إعادة ضبط كلمات التصفية</string>
+    <string name="quick_picks_title">اختيارات سريعة</string>
+    <string name="quick_picks_fetching_from_yt">جارٍ الجلب من YouTube...</string>
+    <string name="quick_picks_songs_from_yt">%1$d أغنية من YouTube</string>
+    <string name="playlist_confirm_name">أكّد اسم قائمة التشغيل:</string>
+    <string name="playlist_action_import">استيراد</string>
+    <string name="playlist_already_exists_title">قائمة التشغيل موجودة بالفعل</string>
+    <string name="playlist_already_exists_body">توجد قائمة تشغيل باسم \"%1$s\" في مكتبتك بالفعل. ماذا تريد أن تفعل؟</string>
+    <string name="playlist_update_existing">تحديث الموجودة</string>
+    <string name="playlist_create_new">إنشاء جديدة</string>
+    <string name="quick_import_title">استيراد سريع</string>
+    <string name="quick_import_desc">زامن قوائم التشغيل والأغاني فورًا</string>
+    <string name="provider_yt_music_subtitle">بثّ واستيراد قوائم التشغيل</string>
+    <string name="provider_telegram_subtitle">بثّ من القنوات والمحادثات</string>
+    <string name="provider_coming_soon">قريبًا</string>
+    <string name="share_card_style">نمط البطاقة:</string>
+    <string name="share_glass">زجاجي</string>
+    <string name="share_solid">صلب</string>
+    <string name="share_card_theme">مظهر البطاقة</string>
+    <string name="share_select_lyrics_hint">اختر الكلمات أدناه لمشاركتها...</string>
+    <string name="share_select_lyrics_title">اختيار الكلمات</string>
+    <string name="recap_failed_to_calculate">فشل حساب إحصاءات الملخص</string>
+    <string name="recap_is_building_title">ملخصك قيد الإعداد!</string>
+    <string name="recap_is_building_desc">استمع إلى عدد أكبر من المقاطع وقوائم التشغيل لفتح عاداتك الاستماعية المخصصة وقوائمك الأعلى وشخصيتك الموسيقية.</string>
+    <string name="recap_explore_music_now">استكشف الموسيقى الآن</string>
+    <string name="recap_listening_in_numbers">استماعك بالأرقام</string>
+    <string name="recap_summary_journeys">ملخص رحلاتك الموسيقية.</string>
+    <string name="recap_listening_time">وقت الاستماع</string>
+    <string name="recap_discovered_artists">الفنانون المكتشفون</string>
+    <string name="recap_play_top_tracks_now">تشغيل أفضل المقاطع الآن</string>
+    <string name="recap_save_playlist">حفظ قائمة التشغيل</string>
+    <string name="recap_share_recap">مشاركة الملخص</string>
+    <string name="about_donate_support_title">تبرّع للدعم</string>
+    <string name="about_donate_support_desc">UPI (الهند) وKo-fi (عالميًا)</string>
+    <string name="about_rate_app_title">قيّم PixelMusic</string>
+    <string name="about_rate_app_desc">امنحنا نجمة على GitHub</string>
+    <string name="about_share_app_title">مشاركة التطبيق</string>
+    <string name="about_share_app_desc">انصح الآخرين بـ PixelMusic</string>
+    <string name="about_privacy_policy_title">سياسة الخصوصية</string>
+    <string name="about_privacy_policy_desc">اطّلع على التزامنا بالخصوصية</string>
+    <string name="about_i_understand">فهمت</string>
+    <string name="artist_singular">فنان</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_search">بحث</string>
+    <string name="search_results">نتائج البحث</string>
+    <string name="song_info_resolving_format">جارٍ تجهيز %1$s • %2$s كيلوبت/ث • %3$s</string>
+    <string name="tab_playlists">قوائم التشغيل</string>
+    <string name="tab_folders">المجلدات</string>
+    <string name="tab_liked">المعجب بها</string>
+    <string name="home_todays_mix_subtitle">مزيج اليوم لك</string>
+    <string name="home_greeting_morning_1">صباح الخير، %1$s! ☀️</string>
+    <string name="home_greeting_morning_2">سعيد باستيقاظك، %1$s. 🌅</string>
+    <string name="home_greeting_morning_3">أهلًا بعودتك، %1$s! 🌅</string>
+    <string name="home_greeting_morning_4">جاهز لليوم، %1$s؟ ☀️</string>
+    <string name="home_greeting_morning_anon_1">صباح الخير! ☀️</string>
+    <string name="home_greeting_morning_anon_2">سعيد باستيقاظك. 🌅</string>
+    <string name="home_greeting_morning_anon_3">أهلًا بعودتك! 🌅</string>
+    <string name="home_greeting_morning_anon_4">جاهز لليوم؟ ☀️</string>
+    <string name="home_greeting_afternoon_1">طاب مساؤك، %1$s! ☀️</string>
+    <string name="home_greeting_afternoon_2">تحتاج استراحة، %1$s؟ 💆</string>
+    <string name="home_greeting_afternoon_3">سعيد برؤيتك، %1$s. 🍕</string>
+    <string name="home_greeting_afternoon_4">أتمنى أن يسير يومك بخير، %1$s. 🌟</string>
+    <string name="home_greeting_afternoon_anon_1">طاب مساؤك! ☀️</string>
+    <string name="home_greeting_afternoon_anon_2">تحتاج استراحة؟ 💆</string>
+    <string name="home_greeting_afternoon_anon_3">سعيد برؤيتك. 🍕</string>
+    <string name="home_greeting_afternoon_anon_4">أتمنى أن يسير يومك بخير. 🌟</string>
+    <string name="home_greeting_evening_1">أهلًا بك في البيت، %1$s! 🏡</string>
+    <string name="home_greeting_evening_2">حان وقت الاسترخاء، %1$s. 🌃</string>
+    <string name="home_greeting_evening_3">استماع عند الغروب، %1$s. 🌇</string>
+    <string name="home_greeting_evening_4">أتمنى أن يومك كان جميلًا، %1$s! 💛</string>
+    <string name="home_greeting_evening_anon_1">أهلًا بك في البيت! 🏡</string>
+    <string name="home_greeting_evening_anon_2">حان وقت الاسترخاء. 🌃</string>
+    <string name="home_greeting_evening_anon_3">استماع عند الغروب. 🌇</string>
+    <string name="home_greeting_evening_anon_4">أتمنى أن يومك كان جميلًا! 💛</string>
+    <string name="home_greeting_night_1">تحت النجوم، %1$s 🌌</string>
+    <string name="home_greeting_night_2">مستيقظ حتى وقت متأخر، %1$s؟ 🌙</string>
+    <string name="home_greeting_night_3">ساعات الهدوء، %1$s. 🕯️</string>
+    <string name="home_greeting_night_4">نم قرير العين، %1$s. 💤</string>
+    <string name="home_greeting_night_anon_1">تحت النجوم 🌌</string>
+    <string name="home_greeting_night_anon_2">مستيقظ حتى وقت متأخر؟ 🌙</string>
+    <string name="home_greeting_night_anon_3">ساعات الهدوء. 🕯️</string>
+    <string name="home_greeting_night_anon_4">نم قرير العين. 💤</string>
+    <string name="home_header_pill_title">PixelMusic</string>
+    <string name="explore_chip_all">الكل</string>
+    <string name="explore_chip_local">محلي</string>
+    <string name="explore_chip_podcasts">بودكاست</string>
+    <string name="explore_chip_feel_good">مبهج</string>
+    <string name="explore_chip_energize">نشاط</string>
+    <string name="explore_chip_relax">استرخاء</string>
+    <string name="explore_chip_workout">تمرين</string>
+    <string name="explore_chip_commute">التنقل</string>
+    <string name="explore_chip_focus">تركيز</string>
+    <string name="explore_artist_spotlight_badge">الفنان تحت الضوء</string>
+    <string name="explore_top_track_prefix">أفضل مقطع: %1$s</string>
+    <string name="explore_btn_artist_radio">راديو الفنان</string>
+    <string name="explore_btn_view_artist">عرض الفنان</string>
+    <string name="explore_subtitle_most_replayed_musicians">الموسيقيون الأكثر إعادة تشغيل لديك</string>
+    <string name="explore_subtitle_most_played_artists">الفنانون الأكثر تشغيلًا من مكتبتك</string>
+    <string name="explore_subtitle_recent_history">من سجلك الأخير</string>
+    <string name="explore_subtitle_rotatory_history">من سجلك كثير التكرار</string>
+    <string name="explore_subtitle_artist_radio_station">محطة راديو الفنان</string>
+    <string name="explore_subtitle_high_affinity_rotation">من مفضلاتك عالية الصلة</string>
+    <string name="explore_section_albums_for_you">ألبومات من أجلك</string>
+    <string name="explore_subtitle_verified_records">إصدارات موثّقة من أبرز فنانيك</string>
+    <string name="explore_subtitle_local_albums">من مجموعة ألبوماتك المحلية</string>
+    <string name="explore_section_recently_added">أُضيف مؤخرًا</string>
+    <string name="explore_subtitle_recently_added_desc">أحدث المقاطع من مكتبتك وتنزيلاتك</string>
+    <string name="badge_new">جديد</string>
+    <string name="badge_recent">حديث</string>
+    <string name="see_all_quick_picks_cd">عرض كل الاختيارات السريعة</string>
+    <string name="download_album">تنزيل الألبوم</string>
+    <string name="add_songs_to_playlist">إضافة أغانٍ إلى قائمة تشغيل</string>
+    <string name="like_album">الإعجاب بالألبوم</string>
+    <string name="unlike_album">إلغاء الإعجاب بالألبوم</string>
+    <string name="add_all_to_queue">إضافة الكل إلى قائمة الانتظار</string>
+    <string name="play_next_in_queue">تشغيل التالي في قائمة الانتظار</string>
+    <string name="toast_downloading_album_songs">جارٍ تنزيل أغاني الألبوم...</string>
+    <string name="toast_tuned_out_added">تم الاستبعاد: سيُوصى بهذه الأغنية أقل</string>
+    <string name="toast_tuned_out_removed">أُزيلت من المستبعدات</string>
+    <string name="toast_deleted_from_offline_cache">حُذفت من التخزين دون اتصال</string>
+    <string name="toast_download_cancelled">أُلغي التنزيل</string>
+    <string name="toast_download_started">بدأ التنزيل</string>
+    <string name="toast_removed_dislike">أُزيلت علامة عدم الإعجاب</string>
+    <string name="settings_category_content_title">المحتوى</string>
+    <string name="settings_category_content_subtitle">بلد المحتوى ولغته وعوامل التصفية ومصادر الاقتراحات</string>
+    <string name="settings_content_language_title">لغة المحتوى</string>
+    <string name="settings_content_language_desc">حدّد لغة محتوى YouTube Music المفضلة</string>
+    <string name="settings_content_country_title">بلد المحتوى</string>
+    <string name="settings_content_country_desc">حدّد بلد محتوى YouTube Music المفضل</string>
+    <string name="settings_playlist_suggestion_title">مصدر اقتراحات قوائم التشغيل</string>
+    <string name="settings_playlist_suggestion_desc">مصدر اقتراحات الأغاني لقوائم التشغيل</string>
+    <string name="settings_hide_explicit_title">إخفاء المحتوى الصريح</string>
+    <string name="settings_hide_explicit_desc">عدم عرض الأغاني المصنفة كصريحة</string>
+    <string name="settings_hide_video_title">إخفاء الفيديوهات</string>
+    <string name="settings_hide_video_desc">عدم عرض نتائج الفيديو في البحث والخلاصات</string>
+    <string name="settings_my_top_size_title">حجم قائمة الأكثر تشغيلًا</string>
+    <string name="settings_my_top_size_desc">عدد الأغاني المضمّنة في قائمة إحصاءات الأكثر تشغيلًا</string>
+    <string name="settings_set_quick_picks_title">ضبط الاختيارات السريعة</string>
+    <string name="settings_set_quick_picks_desc">اختر نمط مصدر المحتوى لقسم الاختيارات السريعة</string>
+    <string name="settings_quick_picks_mode_title">نمط عرض الاختيارات السريعة</string>
+    <string name="settings_quick_picks_mode_desc">اضبط نمط تخطيط عرض الاختيارات السريعة</string>
+    <string name="settings_quick_picks_mode_square">شريط مربع</string>
+    <string name="settings_quick_picks_mode_classic">شريط كلاسيكي</string>
+    <string name="settings_quick_picks_mode_list">شبكة قائمة</string>
+    <string name="settings_quick_picks_mode_uncontained">شريط غير مقيّد</string>
+    <string name="settings_category_ai_title">تكامل الذكاء الاصطناعي (β)</string>
+    <string name="settings_category_ai_subtitle">مزوّدو الذكاء الاصطناعي ومفاتيح API وإعدادات النماذج</string>
+    <string name="setcat_album_art_cache_limit_desc">أقصى حجم للتخزين المؤقت قبل حذف أقدم الصور تلقائيًا</string>
+    <string name="setcat_app_icon_title">أيقونة التطبيق</string>
+    <string name="setcat_app_icon_subtitle">اختر أيقونة التطبيق المفضلة</string>
+    <string name="app_icon_blue_purple_title">Aurora</string>
+    <string name="app_icon_blue_purple_desc">أزرق كوبالتي وبنفسجي مميز</string>
+    <string name="app_icon_graphite_title">Obsidian</string>
+    <string name="app_icon_graphite_desc">جرافيت مطفي خفي</string>
+    <string name="app_icon_orange_yellow_title">Amber</string>
+    <string name="app_icon_orange_yellow_desc">ذهبي غروب متألق</string>
+    <string name="app_icon_lime_green_title">Emerald</string>
+    <string name="app_icon_lime_green_desc">أخضر ليموني كهربائي نابض</string>
+    <string name="app_icon_baby_pink_purple_title">Lilac</string>
+    <string name="app_icon_baby_pink_purple_desc">وردي باستيلي ناعم</string>
+    <string name="app_icon_lime_lemon_title">Citron</string>
+    <string name="app_icon_lime_lemon_desc">لمعة كهربائية منعشة</string>
+    <string name="setcat_language_label">لغة التطبيق</string>
+    <string name="setcat_language_desc">اختر اللغة المستخدمة في واجهة التطبيق.</string>
+    <string name="setcat_language_english">English</string>
+    <string name="setcat_language_spanish">Español</string>
+    <string name="setcat_language_german">Deutsch</string>
+    <string name="setcat_language_french">Français</string>
+    <string name="setcat_language_russian">Русский</string>
+    <string name="setcat_language_chinese">简体中文</string>
+    <string name="setcat_language_indonesian">Bahasa Indonesia</string>
+    <string name="setcat_language_italian">Italiano</string>
+    <string name="setcat_language_portuguese">Português</string>
+    <string name="setcat_language_korean">한국어</string>
+    <string name="setcat_language_norwegian">Norsk bokmål</string>
+    <string name="setcat_app_font_label">خط التطبيق</string>
+    <string name="setcat_app_font_desc">اختر بين خط PixelMusic وخط النظام الافتراضي.</string>
+    <string name="setcat_font_pixelmusic">افتراضي PixelMusic</string>
+    <string name="setcat_font_system">افتراضي النظام</string>
+    <string name="setcat_app_color_palette_label">النمط الجاهز للمظهر</string>
+    <string name="setcat_app_color_palette_desc">اختر لوحة ألوان مخصصة جاهزة</string>
+    <string name="setcat_theme_preset_title">النمط الجاهز للمظهر</string>
+    <string name="setcat_theme_preset_desc">اختر لوحة ألوان مخصصة جاهزة</string>
+    <string name="setcat_color_palette_dynamic">افتراضي (ديناميكي)</string>
+    <string name="setcat_color_palette_dynamic_desc">ألوان خلفية النظام</string>
+    <string name="setcat_color_palette_sage">أخضر مريمي</string>
+    <string name="setcat_color_palette_sage_desc">درجات النعناع والمريمية الناعمة</string>
+    <string name="setcat_color_palette_purple">بنفسجي وردي</string>
+    <string name="setcat_color_palette_purple_desc">أوركيد ناعم ووردي خجول</string>
+    <string name="setcat_color_palette_blue">أزرق المحيط</string>
+    <string name="setcat_color_palette_blue_desc">درجات المحيط والسماء الهادئة</string>
+    <string name="setcat_color_palette_orange">برتقالي الغروب</string>
+    <string name="setcat_color_palette_orange_desc">درجات العنبر والخوخ الدافئة</string>
+    <string name="setcat_color_palette_yellow">أصفر مشمس</string>
+    <string name="setcat_color_palette_yellow_desc">درجات العسل والذهب الدافئة</string>
+    <string name="setcat_color_palette_grey">داكن ورمادي</string>
+    <string name="setcat_color_palette_grey_desc">درجات أحادية اللون ورمادية</string>
+    <string name="setcat_player_theme_global">لوحة ألوان التطبيق</string>
+    <string name="setcat_show_collage_title">إظهار الكولاج</string>
+    <string name="setcat_show_collage_subtitle">عرض كولاج الأشكال في Your Mix على الشاشة الرئيسية.</string>
+    <string name="setcat_navbar_style_floating_pill">حبة معبّرة</string>
+    <string name="setcat_navbar_height_adjustment">ضبط ارتفاع شريط التنقل</string>
+    <string name="tab_explore">استكشاف</string>
+    <string name="setcat_battery_optimization_title">تحسين البطارية</string>
+    <string name="setcat_battery_optimization_subtitle">عطّل تحسين البطارية لمنع انقطاع التشغيل.</string>
+    <string name="toast_battery_already_disabled">تحسين البطارية معطّل بالفعل</string>
+    <string name="setcat_cast">البث</string>
+    <string name="setcat_cast_autoplay_label">تشغيل تلقائي عند الاتصال/قطع الاتصال بالبث</string>
+    <string name="setcat_cast_autoplay_desc">ابدأ التشغيل فورًا بعد تبديل اتصالات البث.</string>
+    <string name="setcat_hifi_mode_title">وضع Hi-Fi</string>
+    <string name="setcat_hifi_mode_subtitle_supported">إخراج صوت بدقة 32 بت عائم. عطّله إذا تقطّع التشغيل على جهازك.</string>
+    <string name="setcat_hifi_mode_subtitle_unsupported">غير مدعوم على هذا الجهاز (PCM_FLOAT AudioTrack غير متاح).</string>
+    <string name="setcat_ai_provider_section">مزوّد الذكاء الاصطناعي</string>
+    <string name="setcat_ai_provider_label">المزوّد</string>
+    <string name="setcat_ai_provider_desc">اختر مزوّد الذكاء الاصطناعي</string>
+    <string name="setcat_safe_token_title">وضع الرموز الآمن</string>
+    <string name="setcat_safe_token_on">مفعّل — سريع ورخيص. يرسل الحد الأدنى من البيانات (~1K رمز) إلى الذكاء الاصطناعي.</string>
+    <string name="setcat_safe_token_off">متوقف — سياق عميق. يرسل ملف الاستماع الكامل (~8K رمز) لنتائج أغنى.</string>
+    <string name="setcat_credentials">بيانات الاعتماد</string>
+    <string name="setcat_ai_api_key_title">مفتاح API لـ %1$s</string>
+    <string name="setcat_ai_api_key_subtitle">احصل عليه من %1$s</string>
+    <string name="setcat_ai_source_gemini">Google AI Studio (aistudio.google.com)</string>
+    <string name="setcat_ai_source_deepseek">DeepSeek Platform (api.deepseek.com)</string>
+    <string name="setcat_ai_source_groq">Groq Console (console.groq.com)</string>
+    <string name="setcat_ai_source_mistral">Mistral AI Platform (console.mistral.ai)</string>
+    <string name="setcat_ai_source_nvidia">NVIDIA Build (build.nvidia.com)</string>
+    <string name="setcat_ai_source_kimi">Moonshot AI Platform (platform.moonshot.cn)</string>
+    <string name="setcat_ai_source_glm">Zhipu AI Open Platform (bigmodel.cn)</string>
+    <string name="setcat_ai_source_openai">OpenAI Platform (platform.openai.com)</string>
+    <string name="setcat_model_selection">اختيار النموذج</string>
+    <string name="setcat_loading_models">جارٍ تحميل النماذج المتاحة…</string>
+    <string name="setcat_ai_model_label">نموذج الذكاء الاصطناعي</string>
+    <string name="setcat_ai_model_desc">اختر نموذجًا.</string>
+    <string name="setcat_prompt_behavior">سلوك الطلب</string>
+    <string name="setcat_system_prompt_title">طلب النظام</string>
+    <string name="setcat_system_prompt_subtitle">خصّص طريقة تصرّف الذكاء الاصطناعي.</string>
+    <string name="setcat_ai_usage_report">تقرير استخدام الذكاء الاصطناعي</string>
+    <string name="setcat_total_consumption_title">إجمالي الاستهلاك</string>
+    <string name="setcat_ai_usage_tokens_subtitle">تتبّع %1$s رمز\nالطلب: %2$s | الإخراج: %3$s | التفكير: %4$s</string>
+    <string name="setcat_about_pixelmusicer_title">حول PixelMusic</string>
+    <string name="setcat_about_pixelmusicer_subtitle">إصدار التطبيق والشكر والمزيد.</string>
+    <string name="backup_file_name_format">PixelMusic_Backup_%1$d.pxpl</string>
+    <string name="setcat_ai_clear_logs">مسح السجلات</string>
+    <string name="setcat_ai_activity_log_title">سجل نشاط الذكاء الاصطناعي (%1$d)</string>
+    <string name="cd_show">إظهار</string>
+    <string name="cd_hide">إخفاء</string>
+    <string name="setcat_streaming_title">البث وتوفير البيانات</string>
+    <string name="setcat_streaming_audio_quality_wifi_title">جودة البث عبر WiFi</string>
+    <string name="setcat_streaming_audio_quality_wifi_desc">اختر جودة الصوت عند البث عبر شبكات WiFi.</string>
+    <string name="setcat_streaming_audio_quality_mobile_title">جودة البث عبر بيانات الجوال</string>
+    <string name="setcat_streaming_audio_quality_mobile_desc">اختر جودة الصوت عند البث عبر بيانات الجوال أو الشبكات المحدودة.</string>
+    <string name="setcat_force_high_quality_mobile_title">فرض الجودة العالية على بيانات الجوال</string>
+    <string name="setcat_force_high_quality_mobile_desc">البث بجودة عالية حتى عند الاتصال بشبكات الجوال أو المحدودة.</string>
+    <string name="setcat_cache_liked_songs_title">تخزين الأغاني المعجب بها للاستماع دون اتصال</string>
+    <string name="setcat_cache_liked_songs_desc">تنزيل صوت أغاني YouTube المعجب بها تلقائيًا للتشغيل دون اتصال.</string>
+    <string name="setcat_album_art_quality_wifi_title">جودة أغلفة الألبومات عبر WiFi</string>
+    <string name="setcat_album_art_quality_wifi_desc">دقة تنزيل أغلفة الألبومات وعرضها عبر WiFi.</string>
+    <string name="setcat_album_art_quality_mobile_title">جودة أغلفة الألبومات عبر الجوال</string>
+    <string name="setcat_album_art_quality_mobile_desc">دقة تنزيل أغلفة الألبومات وعرضها على الشبكات المحدودة.</string>
+    <string name="setcat_music_storage_limit_title">حد تخزين الموسيقى</string>
+    <string name="setcat_music_storage_limit_desc">أقصى مساحة تخزين محلية مخصصة لموسيقى YouTube المنزّلة.</string>
+    <string name="genre_local_music">موسيقى محلية</string>
+    <string name="setcat_preload_queue_enabled_title">التحميل المسبق لقائمة الانتظار</string>
+    <string name="setcat_preload_queue_enabled_desc">تحميل روابط البث والأغلفة مسبقًا للأغاني القادمة في قائمة الانتظار.</string>
+    <string name="setcat_preload_queue_size_title">حجم التحميل المسبق لقائمة الانتظار</string>
+    <string name="setcat_preload_queue_size_desc">عدد الأغاني القادمة التي يتم تجهيزها وتخزينها مؤقتًا في قائمة الانتظار.</string>
+    <string name="setcat_auto_queue_enabled_title">قائمة انتظار ديناميكية (تشغيل تلقائي)</string>
+    <string name="setcat_auto_queue_enabled_desc">إعادة ملء قائمة الانتظار تلقائيًا بمقاطع ذات صلة عندما يقل العدد المتبقي.</string>
+    <string name="setcat_avoid_repetitive_songs_title">تجنّب الأغاني المكررة</string>
+    <string name="setcat_avoid_repetitive_songs_desc">استبعاد المقاطع المشغّلة مؤخرًا أو كثيرة التكرار من قائمة الانتظار الديناميكية.</string>
+    <string name="setcat_deduplicate_queue_title">إزالة تكرار عناصر قائمة الانتظار</string>
+    <string name="setcat_deduplicate_queue_desc">إزالة الأغاني المكررة في قائمة الانتظار بين المحلي وTelegram وYouTube.</string>
+    <string name="setcat_prefer_telegram_alternative_title">تفضيل البدائل (محلي وTelegram)</string>
+    <string name="setcat_prefer_telegram_alternative_desc">تشغيل الصوت المحلي المطابق أولًا، ثم Telegram، وإلا العودة إلى YouTube.</string>
+    <string name="lastfm_integration">تكامل Last.fm</string>
+    <string name="lastfm_integration_desc">اضبط Scrobbling في Last.fm وتحديثات «يُشغَّل الآن» ومعاملات الحد الأدنى</string>
+    <string name="lastfm_not_logged_in">غير مسجّل الدخول</string>
+    <string name="lastfm_action_login">تسجيل الدخول</string>
+    <string name="lastfm_action_logout">تسجيل الخروج</string>
+    <string name="lastfm_enable_scrobbling">تفعيل Scrobbling</string>
+    <string name="lastfm_enable_scrobbling_desc">تسجيل الأغاني التي شغّلتها في ملفك على Last.fm</string>
+    <string name="lastfm_now_playing">تحديث «يُشغَّل الآن»</string>
+    <string name="lastfm_now_playing_desc">حدّث حالتك على Last.fm بالمقطع الحالي</string>
+    <string name="lastfm_scrobbling_configuration">إعدادات Scrobbling</string>
+    <string name="lastfm_scrobble_min_track_duration">الحد الأدنى لمدة المقطع: %1$d ث</string>
+    <string name="lastfm_scrobble_delay_percent">النسبة المئوية لحد Scrobble: %1$d%%</string>
+    <string name="lastfm_scrobble_delay_seconds">أقصى مدة لحد Scrobble: %1$d ث</string>
+    <string name="lastfm_username">اسم المستخدم</string>
+    <string name="lastfm_password">كلمة المرور</string>
+    <string name="lastfm_logging_in">جارٍ تسجيل الدخول…</string>
+    <string name="lastfm_login_failed">فشل تسجيل الدخول: %1$s</string>
+    <string name="lastfm_login_success">تم تسجيل الدخول بنجاح!</string>
+    <string name="lastfm_logged_in_as">تم تسجيل الدخول باسم %1$s</string>
+    <string name="lastfm_login_dialog_title">ربط حساب Last.fm</string>
+    <string name="lastfm_login_dialog_desc">أدخل بيانات حسابك في Last.fm للسماح بـ Scrobbling.</string>
+    <string name="setcat_telegram_artwork_title">استخدام أغلفة من الإنترنت لأغاني Telegram</string>
+    <string name="setcat_telegram_artwork_desc">مطابقة مقاطع Telegram مع YouTube Music لاستخدام أغلفة عالية الجودة.</string>
+    <string name="setcat_playback_client_title">عميل التشغيل</string>
+    <string name="setcat_playback_client_desc">اختر عميل البث. Android VR أسرع؛ عميل الويب يستخدم YouTube Music.</string>
+    <string name="setcat_playback_client_android_vr">Android VR (افتراضي)</string>
+    <string name="setcat_playback_client_web_remix">عميل الويب</string>
+</resources>
