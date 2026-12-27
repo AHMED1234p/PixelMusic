@@ -78,6 +78,9 @@ jobs:
             echo "keyPassword=$KEYSTORE_PASSWORD"
           } > keystore.properties
 
+      - name: Normalize baseline profile encoding
+        run: sed -i '1s/^\\xEF\\xBB\\xBF//' app/src/release/generated/baselineProfiles/baseline-prof.txt
+
       - name: Build alpha release APKs
         run: >
           ./gradlew :app:assembleRelease
