@@ -9,7 +9,7 @@
 <p align="center">
 <a href="https://github.com/ianshulyadav/PixelMusic/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/dark/btn-download.svg"><img src="assets/readme/light/btn-download.svg" alt="Download PixelMusic" height="48"></picture></a>
 <a href="https://t.me/pixelmusicapp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/dark/btn-telegram.svg"><img src="assets/readme/light/btn-telegram.svg" alt="Telegram channel" height="48"></picture></a>
-<a href="https://github.com/ianshulyadav/PixelMusic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/dark/btn-github.svg"><img src="assets/readme/light/btn-github.svg" alt="Source Code" height="48"></picture></a>
+<a href="https://github.com/AHMED1234p/PixelMusic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/dark/btn-github.svg"><img src="assets/readme/light/btn-github.svg" alt="Source Code" height="48"></picture></a>
 <a href="#support"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/dark/btn-donate.svg"><img src="assets/readme/light/btn-donate.svg" alt="Support" height="48"></picture></a>
 </p>
 
@@ -81,7 +81,7 @@ It supports high-resolution local audio formats including FLAC, ALAC, WAV, APE, 
 </details>
 
 ```bash
-git clone https://github.com/ianshulyadav/PixelMusic.git
+git clone https://github.com/AHMED1234p/PixelMusic.git
 cd PixelMusic
 ./gradlew :app:assembleDebug
 ```
