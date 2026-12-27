@@ -78,9 +78,8 @@ jobs:
             echo "keyPassword=$KEYSTORE_PASSWORD"
           } > keystore.properties
 
-      - name: Normalize baseline profile encoding
-        run: |
-          python3 -c "from pathlib import Path; p = Path('app/src/release/generated/baselineProfiles/baseline-prof.txt'); data = p.read_bytes(); p.write_bytes(data[3:] if data.startswith(bytes.fromhex('efbbbf')) else data)"
+      - name: Normalize Android baseline profile encoding
+        run: python3 tools/ci/normalize_android_profiles.py
 
       - name: Build alpha release APKs
         run: >
