@@ -120,6 +120,9 @@ jobs:
             echo "keyPassword=$KEYSTORE_PASSWORD"
           } > keystore.properties
 
+      - name: Normalize Android baseline profile encoding
+        run: python3 tools/ci/normalize_android_profiles.py
+
       - name: Build Phone nightly release APKs
         run: ./gradlew :app:assembleRelease -Ppixelplayer.enableAbiSplits=true
 
