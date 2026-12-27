@@ -28,6 +28,9 @@ jobs:
       - name: Accept Android SDK licenses
         run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
 
+      - name: Normalize Android baseline profile encoding
+        run: python3 tools/ci/normalize_android_profiles.py
+
       - name: Build debug APK
         run: chmod +x gradlew && ./gradlew :app:assembleDebug --no-daemon
       - name: Upload APK
